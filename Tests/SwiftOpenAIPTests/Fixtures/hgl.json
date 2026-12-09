@@ -1,0 +1,375 @@
+[
+  {
+    "_id": "629212181af44633bbed9742",
+    "name": "BRAUNECK",
+    "type": 0,
+    "category": [
+      1,
+      0
+    ],
+    "access": [
+      1,
+      0
+    ],
+    "country": "DE",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        11.52317,
+        47.66344
+      ]
+    },
+    "elevation": {
+      "value": 1537,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "createdAt": "2022-05-28T12:14:16.334Z",
+    "updatedAt": "2022-05-28T12:14:42.776Z",
+    "elevationGeoid": {
+      "geoidHeight": 47.35890367509015,
+      "hae": 1584.3589036750902
+    },
+    "certified": true
+  },
+  {
+    "_id": "629210c31af44633bbed964f",
+    "name": "WALLBERG",
+    "type": 0,
+    "category": [
+      1,
+      0
+    ],
+    "access": [
+      1,
+      0
+    ],
+    "country": "DE",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        11.79064,
+        47.66102
+      ]
+    },
+    "elevation": {
+      "value": 1586,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "createdAt": "2022-05-28T12:08:35.743Z",
+    "updatedAt": "2022-05-28T12:14:40.095Z",
+    "elevationGeoid": {
+      "geoidHeight": 47.30305212688549,
+      "hae": 1633.3030521268854
+    },
+    "certified": true
+  },
+  {
+    "_id": "629210271af44633bbed95dd",
+    "name": "KÖNIGSTUHL",
+    "type": 0,
+    "category": [
+      1,
+      0
+    ],
+    "access": [
+      3,
+      0,
+      4
+    ],
+    "country": "DE",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        8.72715,
+        49.40394
+      ]
+    },
+    "elevation": {
+      "value": 552,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "createdAt": "2022-05-28T12:05:59.740Z",
+    "updatedAt": "2022-05-28T14:49:16.515Z",
+    "elevationGeoid": {
+      "geoidHeight": 48.06654998759413,
+      "hae": 600.0665499875942
+    },
+    "certified": true,
+    "suitableWindDirection": [
+      6
+    ]
+  },
+  {
+    "_id": "69b30998f40afe4bcee1449a",
+    "createdAt": "2026-03-12T18:44:40.456Z",
+    "updatedAt": "2026-03-12T20:44:37.196Z",
+    "name": "MONTE SAN GIORGIO - PIOSSASCO (TO)",
+    "type": 0,
+    "category": [
+      0
+    ],
+    "access": [
+      0,
+      4
+    ],
+    "certified": false,
+    "suitableWindDirection": [
+      2,
+      3,
+      4
+    ],
+    "country": "IT",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        7.44777,
+        44.99709
+      ]
+    },
+    "elevation": {
+      "value": 828,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 51,
+      "hae": 879
+    }
+  },
+  {
+    "_id": "691b8070b47e5cd40fd83ff9",
+    "createdAt": "2025-11-17T20:07:12.436Z",
+    "updatedAt": "2025-11-18T06:27:16.112Z",
+    "name": "LA BAJADA",
+    "type": 0,
+    "category": [
+      0
+    ],
+    "access": [
+      3
+    ],
+    "certified": true,
+    "suitableWindDirection": [
+      5,
+      6,
+      7
+    ],
+    "country": "US",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -106.22602,
+        35.56238
+      ]
+    },
+    "elevation": {
+      "value": 1855,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": -20,
+      "hae": 1835
+    },
+    "remarks": "Ridge soarable with some thermals.  Top landing only.  Bottom landing is available, but it is on Indian land, next to their homes, not allowed, and a very long retrieve for hg, or a long hike back up for pg."
+  },
+  {
+    "_id": "6293b3e7c62e4ba5ee8d61fc",
+    "name": "SHASHICA PARAGLIDING TAKEOFF",
+    "type": 0,
+    "category": [
+      0
+    ],
+    "certified": false,
+    "country": "AL",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        19.50707,
+        40.41043
+      ]
+    },
+    "elevation": {
+      "value": 687,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 34.93477220186455,
+      "hae": 721.5133244479583
+    },
+    "createdAt": "2022-05-29T17:56:55.277Z",
+    "updatedAt": "2022-05-29T17:56:55.869Z"
+  },
+  {
+    "_id": "6293b4bcc62e4ba5ee8d7bb2",
+    "name": "MT. HATIS PARAGLDING TAKE-OFF SITE",
+    "type": 0,
+    "certified": false,
+    "country": "AM",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        44.69772,
+        40.29625
+      ]
+    },
+    "elevation": {
+      "value": 1926,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 21.62634221348094,
+      "hae": 1947.403075611919
+    },
+    "createdAt": "2022-05-29T18:00:28.140Z",
+    "updatedAt": "2022-05-29T18:00:28.280Z"
+  },
+  {
+    "_id": "6293a51ec62e4ba5ee8c3801",
+    "name": "DIEDAMSKOPF WINTERLANDEPLATZ",
+    "type": 1,
+    "category": [
+      0,
+      1
+    ],
+    "certified": true,
+    "country": "AT",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        10.00903,
+        47.31497
+      ]
+    },
+    "elevation": {
+      "value": 833,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 49.03909550047976,
+      "hae": 882.2856775317298
+    },
+    "createdAt": "2022-05-29T16:53:50.722Z",
+    "updatedAt": "2022-05-29T16:53:50.868Z"
+  },
+  {
+    "_id": "6293a592c62e4ba5ee8c45ac",
+    "name": "STARTPLATZ NORD",
+    "type": 0,
+    "category": [
+      0
+    ],
+    "certified": true,
+    "country": "AT",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        13.77611,
+        47.37658
+      ]
+    },
+    "elevation": {
+      "value": 1907,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 48.823752555691584,
+      "hae": 1955.6946021650665
+    },
+    "createdAt": "2022-05-29T16:55:46.925Z",
+    "updatedAt": "2022-05-29T16:55:47.049Z"
+  },
+  {
+    "_id": "6293a505c62e4ba5ee8c34b0",
+    "name": "NIEDERE BEZAU STARTPLATZ",
+    "type": 0,
+    "category": [
+      0,
+      1
+    ],
+    "certified": true,
+    "country": "AT",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        9.94466,
+        47.39883
+      ]
+    },
+    "elevation": {
+      "value": 1680,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 48.24419189054865,
+      "hae": 1727.9720971639865
+    },
+    "createdAt": "2022-05-29T16:53:25.045Z",
+    "updatedAt": "2022-05-29T16:53:25.186Z"
+  },
+  {
+    "_id": "6293a5bfc62e4ba5ee8c4938",
+    "name": "STARTRAMPE HANG-GLIDING",
+    "type": 0,
+    "category": [
+      1
+    ],
+    "certified": false,
+    "country": "AT",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        9.9373,
+        47.40372
+      ]
+    },
+    "elevation": {
+      "value": 1509,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 48.18178918768032,
+      "hae": 1557.1885030548683
+    },
+    "createdAt": "2022-05-29T16:56:31.799Z",
+    "updatedAt": "2022-05-29T16:56:31.928Z"
+  },
+  {
+    "_id": "6293a4e4c62e4ba5ee8c30fb",
+    "name": "STARTPLATZ WEST",
+    "type": 0,
+    "category": [
+      0,
+      1
+    ],
+    "certified": false,
+    "country": "AT",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        13.10952,
+        47.8031
+      ]
+    },
+    "elevation": {
+      "value": 1252,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 45.841324308344525,
+      "hae": 1297.6213536052196
+    },
+    "createdAt": "2022-05-29T16:52:52.222Z",
+    "updatedAt": "2022-05-29T16:52:52.355Z"
+  }
+]

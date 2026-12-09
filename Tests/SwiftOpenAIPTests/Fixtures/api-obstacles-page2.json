@@ -1,0 +1,43 @@
+{
+ "limit": 2,
+ "totalCount": 3,
+ "totalPages": 2,
+ "page": 2,
+ "nextPage": null,
+ "items": [
+  {
+   "_id": "6888b7cba002b38b05223d2c",
+   "osmId": "2187400264",
+   "country": "CH",
+   "createdAt": "2025-07-29T12:00:11.255Z",
+   "createdBy": "openaip-system",
+   "elevation": {
+    "value": 480,
+    "unit": 0,
+    "referenceDatum": 1
+   },
+   "elevationGeoid": {
+    "geoidHeight": 48,
+    "hae": 528
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.48189,
+     47.03634
+    ]
+   },
+   "name": "Obstacle",
+   "osmImportJobId": "7e33729d-3dd3-474c-b84b-ba27afaeb2b6",
+   "osmTags": {
+    "key": "generator:source",
+    "value": "wind",
+    "power": "generator"
+   },
+   "osmUpdatedAt": "2026-12-01T03:10:15.540Z",
+   "type": 0,
+   "updatedAt": "2026-12-01T03:10:15.540Z",
+   "updatedBy": "openaip-system"
+  }
+ ]
+}

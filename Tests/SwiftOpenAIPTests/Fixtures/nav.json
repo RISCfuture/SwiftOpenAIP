@@ -1,0 +1,1454 @@
+[
+  {
+    "_id": "62616fb0abdcc7f0ccbc5602",
+    "name": "WILLISAU",
+    "identifier": "WIL",
+    "type": 7,
+    "country": "CH",
+    "channel": "116X",
+    "frequency": {
+      "value": "116.900",
+      "unit": 2
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        7.90581,
+        47.17836
+      ]
+    },
+    "elevation": {
+      "value": 739,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "magneticDeclination": 4,
+    "alignedTrueNorth": false,
+    "createdAt": "2022-04-21T14:52:32.827Z",
+    "updatedAt": "2025-11-16T19:53:50.287Z",
+    "createdBy": "import-script",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "elevationGeoid": {
+      "geoidHeight": 48,
+      "hae": 787
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "range": {
+      "value": 50,
+      "unit": 2
+    },
+    "remarks": "DOC 50 NM / 25’000 ft, range \n80 NM in sector 0° - 105°."
+  },
+  {
+    "_id": "62616ee0abdcc7f0ccbc3901",
+    "name": "SAN JUAN",
+    "identifier": "JUA",
+    "type": 4,
+    "country": "AR",
+    "channel": "78X",
+    "frequency": {
+      "value": "113.100",
+      "unit": 2
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -68.42139,
+        -31.56389
+      ]
+    },
+    "elevation": {
+      "value": 592,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "magneticDeclination": -2.392,
+    "alignedTrueNorth": false,
+    "createdAt": "2022-04-21T14:49:04.619Z",
+    "updatedAt": "2022-10-19T18:28:13.794Z",
+    "createdBy": "import-script",
+    "updatedBy": "openaip-system",
+    "elevationGeoid": {
+      "geoidHeight": 23.724591999999944,
+      "hae": 615.7245919999999
+    },
+    "range": {
+      "value": 179,
+      "unit": 2
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "remarks": "330 Km. \n(*) Restricciones: Entre el RDL 220 y el RDL 330 (pasando por el RDL 280), fuera de las 10 NM DME  (VOR), NO UTILIZAR por debajo de FL 100 y entre el RDL 020 y el RDL 090 (pasando por el RDL 050), fuera de las 15 NM DME (VOR), NO UTILIZAR por debajo de FL 080, debido a oscilaciones fuera de tolerancia por efecto montaña."
+  },
+  {
+    "_id": "64246b67002514465f9fcd37",
+    "magneticDeclination": 0.556,
+    "alignedTrueNorth": false,
+    "createdAt": "2023-03-29T16:46:31.513Z",
+    "updatedAt": "2023-03-29T16:46:31.516Z",
+    "name": "NGONG",
+    "identifier": "GV",
+    "type": 6,
+    "country": "KE",
+    "channel": "106X",
+    "frequency": {
+      "value": "115.900",
+      "unit": 2
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        36.63794,
+        -1.39659
+      ]
+    },
+    "elevation": {
+      "value": 2378,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": -16.105366429919997,
+      "hae": 2361.89463357008
+    },
+    "range": {
+      "value": 50,
+      "unit": 2
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "createdBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2",
+    "updatedBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2"
+  },
+  {
+    "_id": "62616c40abdcc7f0ccbbd90d",
+    "name": "BOOIE",
+    "identifier": "BO",
+    "type": 2,
+    "country": "US",
+    "channel": "52X",
+    "frequency": {
+      "value": "221.000",
+      "unit": 1
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -82.49627,
+        36.39863
+      ]
+    },
+    "elevation": {
+      "value": 476,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "magneticDeclination": -7,
+    "alignedTrueNorth": false,
+    "createdAt": "2022-04-21T14:37:52.624Z",
+    "updatedAt": "2026-12-04T23:01:36.887Z",
+    "createdBy": "import-script",
+    "updatedBy": "openaip-system",
+    "elevationGeoid": {
+      "geoidHeight": -32,
+      "hae": 444
+    },
+    "range": {
+      "value": 25,
+      "unit": 2
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "remarks": "NDB UNMONITORED WHEN ATCT CLOSED."
+  },
+  {
+    "_id": "62616bd6abdcc7f0ccbbc948",
+    "name": "ALBANY",
+    "identifier": "ALB",
+    "type": 5,
+    "country": "US",
+    "channel": "100X",
+    "frequency": {
+      "value": "115.300",
+      "unit": 2
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -73.80318,
+        42.74728
+      ]
+    },
+    "elevation": {
+      "value": 83,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "magneticDeclination": -13,
+    "alignedTrueNorth": false,
+    "createdAt": "2022-04-21T14:36:06.461Z",
+    "updatedAt": "2026-12-04T23:01:26.531Z",
+    "createdBy": "import-script",
+    "updatedBy": "openaip-system",
+    "elevationGeoid": {
+      "geoidHeight": -32,
+      "hae": 51
+    },
+    "range": {
+      "value": 25,
+      "unit": 2
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "remarks": "VOR UNUSBL 045-065 BYD 11 NM; 066-069 BYD 11 NM BLW 10000 FT; 078-088 BYD 20 NM BLW 10000 FT; 109-121; 121-131 WI 30 NM BLW 9900 FT; 121-131 BYD 30 NM; 131-168; 184-189; 226-269 BYD 29 NM BLW 15000 FT; 312-315; 333-343.\nTACAN AZM UNUSBL 032-042 BYD 15 NM; 164-168; 303-308 BYD 37 NM; 308-333.\nDME UNUSBL 303-308 BYD 37 NM.\nVOT UNUSBL NORTH OF TWY M; TWY C EAST OF TWY N."
+  },
+  {
+    "_id": "62616e6aabdcc7f0ccbc27f1",
+    "name": "TYNDALL",
+    "identifier": "PAM",
+    "type": 1,
+    "country": "US",
+    "channel": "64X",
+    "frequency": {
+      "value": "133.700",
+      "unit": 2
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -85.57241,
+        30.074
+      ]
+    },
+    "elevation": {
+      "value": 2,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "magneticDeclination": -4,
+    "alignedTrueNorth": false,
+    "createdAt": "2022-04-21T14:47:06.060Z",
+    "updatedAt": "2026-12-04T23:26:16.898Z",
+    "createdBy": "import-script",
+    "updatedBy": "openaip-system",
+    "elevationGeoid": {
+      "geoidHeight": -28,
+      "hae": -26
+    },
+    "range": {
+      "value": 80,
+      "unit": 2
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "remarks": "NO NOTAM MP: 0900-1200Z++ MON-FRI.\nTACAN AZM UNUSBL 050-060 BYD 25 NM."
+  },
+  {
+    "_id": "62616c00abdcc7f0ccbbcfa4",
+    "name": "BAGE",
+    "identifier": "BGE",
+    "type": 3,
+    "country": "BR",
+    "channel": "100X",
+    "frequency": {
+      "value": "115.300",
+      "unit": 2
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -54.10972,
+        -31.39083
+      ]
+    },
+    "elevation": {
+      "value": 181,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "magneticDeclination": -14.726379605787226,
+    "alignedTrueNorth": false,
+    "createdAt": "2022-04-21T14:36:48.698Z",
+    "updatedAt": "2022-10-19T18:08:01.063Z",
+    "createdBy": "import-script",
+    "updatedBy": "openaip-system",
+    "elevationGeoid": {
+      "geoidHeight": 13.25105199999986,
+      "hae": 194.25105199999985
+    },
+    "range": {
+      "value": 50,
+      "unit": 2
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    }
+  },
+  {
+    "_id": "645b5b383ae282153c550db2",
+    "createdBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "createdAt": "2023-05-10T08:52:08.722Z",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedAt": "2023-05-10T08:59:09.807Z",
+    "name": "GLENTEIGE",
+    "identifier": "GTG",
+    "type": 0,
+    "country": "IE",
+    "channel": "88Y",
+    "frequency": {
+      "value": "114.150",
+      "unit": 2
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -6.14553,
+        52.85308
+      ]
+    },
+    "elevation": {
+      "value": 258,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 56.422485428000016,
+      "hae": 314.422485428
+    },
+    "magneticDeclination": -1.64,
+    "alignedTrueNorth": false,
+    "range": {
+      "value": 100,
+      "unit": 2
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "remarks": "DOC 100NM except in Southwest sector max usable range at FL075 and below is 63NM"
+  },
+  {
+    "_id": "62616d30abdcc7f0ccbbfaa4",
+    "name": "HAMBURG",
+    "identifier": "HAM",
+    "type": 8,
+    "country": "DE",
+    "channel": "78X",
+    "frequency": {
+      "value": "113.100",
+      "unit": 2
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        10.205,
+        53.68555
+      ]
+    },
+    "elevation": {
+      "value": 40,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "magneticDeclination": 3.657158288390365,
+    "alignedTrueNorth": false,
+    "createdAt": "2022-04-21T14:41:52.597Z",
+    "updatedAt": "2022-10-19T18:16:12.907Z",
+    "createdBy": "import-script",
+    "updatedBy": "openaip-system",
+    "elevationGeoid": {
+      "geoidHeight": 40.020024835576265,
+      "hae": 80.02002483557627
+    },
+    "range": {
+      "value": 60,
+      "unit": 2
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    }
+  },
+  {
+    "_id": "62c1c99d0bd79cc123901715",
+    "name": "PARANA",
+    "identifier": "PAR",
+    "type": 4,
+    "country": "AR",
+    "channel": "115X",
+    "frequency": {
+      "value": "116.800",
+      "unit": 2
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -60.48472,
+        -31.80139
+      ]
+    },
+    "elevation": {
+      "value": 76,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "magneticDeclination": -10,
+    "alignedTrueNorth": true,
+    "range": {
+      "value": 229,
+      "unit": 2
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "createdAt": "2022-07-03T16:53:49.602Z",
+    "updatedAt": "2025-11-19T16:15:45.422Z",
+    "createdBy": "33UksrM1zMN4FVVDX80R77uayyk1",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "elevationGeoid": {
+      "geoidHeight": 17,
+      "hae": 93
+    }
+  },
+  {
+    "_id": "694c36b9243d4006b4f7fb7d",
+    "createdBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "createdAt": "2025-12-24T18:53:45.383Z",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedAt": "2025-12-24T19:23:44.655Z",
+    "name": "TAZERBO",
+    "identifier": "TZR",
+    "type": 2,
+    "country": "LY",
+    "channel": "94X",
+    "frequency": {
+      "value": "269.000",
+      "unit": 1
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        21.09333,
+        25.66861
+      ]
+    },
+    "elevation": {
+      "value": 241,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 20,
+      "hae": 261
+    },
+    "magneticDeclination": 4,
+    "alignedTrueNorth": false,
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    }
+  },
+  {
+    "_id": "62616be0abdcc7f0ccbbcad4",
+    "name": "ALTAMIRA",
+    "identifier": "ATM",
+    "type": 3,
+    "country": "BR",
+    "channel": "79X",
+    "frequency": {
+      "value": "113.200",
+      "unit": 2
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -52.24778,
+        -3.24944
+      ]
+    },
+    "elevation": {
+      "value": 105,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "magneticDeclination": -19.62199717071771,
+    "alignedTrueNorth": false,
+    "createdAt": "2022-04-21T14:36:16.835Z",
+    "updatedAt": "2022-10-19T18:07:30.403Z",
+    "createdBy": "import-script",
+    "updatedBy": "openaip-system",
+    "elevationGeoid": {
+      "geoidHeight": -24.814301066666914,
+      "hae": 80.18569893333309
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    }
+  },
+  {
+    "_id": "62616ed8abdcc7f0ccbc37e3",
+    "name": "VIÑA DE MAR",
+    "identifier": "SAL",
+    "type": 2,
+    "country": "CL",
+    "frequency": {
+      "value": "390.000",
+      "unit": 1
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -71.53583,
+        -32.98667
+      ]
+    },
+    "elevation": {
+      "value": 0,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "magneticDeclination": 1,
+    "alignedTrueNorth": false,
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "createdAt": "2022-04-21T14:48:56.956Z",
+    "updatedAt": "2026-07-30T10:14:12.929Z",
+    "createdBy": "import-script",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "remarks": "SAL localizado en prolongación RCL a 6 km THR 05."
+  },
+  {
+    "_id": "62616d5eabdcc7f0ccbc0184",
+    "name": "ANTÀRTICA AD TTE. RODOLFO MARSH MARTIN",
+    "identifier": "IRJ",
+    "type": 4,
+    "country": "AQ",
+    "channel": "80X",
+    "frequency": {
+      "value": "113.300",
+      "unit": 2
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -58.9825,
+        -62.19083
+      ]
+    },
+    "elevation": {
+      "value": 47,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "magneticDeclination": 10,
+    "alignedTrueNorth": false,
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "createdAt": "2022-04-21T14:42:38.700Z",
+    "updatedAt": "2026-07-30T09:59:55.278Z",
+    "createdBy": "import-script",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1"
+  }
+]

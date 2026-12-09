@@ -1,0 +1,238 @@
+name: Data Watch
+
+# Every week, the live OpenAIP exports of every country and layer are parsed end to end, so that
+# a code the library does not know, a field that changes shape, or a country whose export quietly
+# empties is caught before anyone depends on it. The report artifact from the previous run is the
+# baseline, so a record error is reported once, when it first appears.
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  parse:
+    name: Parse the exports
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+      actions: read
+      issues: write
+    env:
+      REPORT_NAME: data-report
+    steps:
+      - uses: actions/checkout@v7.0.1
+
+      - name: Name the report and the log
+        run: |
+          set -euo pipefail
+          {
+            echo "REPORT=$RUNNER_TEMP/report.json"
+            echo "PARSE_LOG=$RUNNER_TEMP/parse.log"
+          } >> "$GITHUB_ENV"
+
+      - uses: SwiftyLab/setup-swift@v1.14.2
+        with:
+          swift-version: "6.4"
+
+      - name: Cache SwiftPM build products
+        uses: actions/cache@v6.1.0
+        with:
+          path: |
+            .build
+            ~/.cache/org.swift.swiftpm
+          key: swiftpm-datawatch-ubuntu-latest-swift6.4-${{ hashFiles('Package.resolved') }}
+
+      - name: Build
+        run: swift build -c release --product SwiftOpenAIP_E2E
+
+      - name: Fetch the previous run's report
+        id: baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+
+          # download-artifact cannot reach another run's artifact without that run's id, which is
+          # itself state to keep somewhere; the newest unexpired artifact of the name is the one.
+          id=$(gh api "repos/$GH_REPO/actions/artifacts?name=$REPORT_NAME&per_page=100" \
+            --jq '[.artifacts[] | select(.name == env.REPORT_NAME and .expired == false)]
+                  | max_by(.id) | .id // empty')
+
+          if [ -z "$id" ]; then
+            echo "No earlier report; this run becomes the baseline for the next one."
+            echo "found=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          gh api "repos/$GH_REPO/actions/artifacts/$id/zip" > previous.zip
+          unzip -o -q previous.zip -d previous
+
+          # A run that crashed before writing its report still uploaded its log, so the artifact
+          # existing does not mean there is anything to compare against.
+          if [ -f previous/report.json ]; then
+            echo "found=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "The earlier report holds nothing to compare; the comparison is skipped."
+            echo "found=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Parse the exports
+        id: parse
+        env:
+          BASELINE_FOUND: ${{ steps.baseline.outputs.found }}
+        run: |
+          set -euo pipefail
+
+          args=(--working-directory "$RUNNER_TEMP/openaip" --report "$REPORT")
+          if [ "$BASELINE_FOUND" = "true" ]; then
+            args+=(--baseline previous/report.json)
+          fi
+
+          # The exit code is captured, not propagated: the report still has to be uploaded,
+          # summarized, and turned into an issue.
+          status=0
+          .build/release/SwiftOpenAIP_E2E "${args[@]}" 2>&1 | tee "$PARSE_LOG" || status=$?
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+
+      - name: Upload the report
+        # Uploaded before anything reads it, and on failure too: this artifact is also the next
+        # run's baseline, so a broken export is reported once rather than every week.
+        if: always()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: data-report
+          path: |
+            ${{ runner.temp }}/report.json
+            ${{ runner.temp }}/parse.log
+          retention-days: 90
+          if-no-files-found: warn
+
+      - name: Read the verdict out of the report
+        id: verdict
+        if: always()
+        run: |
+          set -euo pipefail
+
+          drift=0
+          if [ -f "$REPORT" ]; then
+            drift=$(jq '.drift | length' "$REPORT")
+          fi
+          echo "drift=$drift" >> "$GITHUB_OUTPUT"
+
+      - name: Write the report as Markdown
+        if: always()
+        run: |
+          set -euo pipefail
+
+          # Everything taken from a data set is quoted as code with backticks and pipes removed, so
+          # it can neither break a table nor be read as a mention or a link.
+          jq -r '
+            def quoted: tostring | gsub("[`|\r\n]"; " ") | if . == "" then "" else "`\(.)`" end;
+            def groups($title; $list):
+              if ($list | length) == 0 then empty else
+                "### \($title)", "",
+                "| Kind | Layer | Field | Value | Count | Sources | Samples |",
+                "|---|---|---|---|---:|---|---|",
+                ($list[] | "| \(.kind) | \(.layer) | \(.field // "" | quoted)"
+                  + " | \(.value // "" | quoted) | \(.count)"
+                  + " | \(.sources[:5] | join(", ") | quoted)"
+                  + " | \((.sampleValues + .sampleRecords)[:3] | join(", ") | quoted) |"),
+                ""
+              end;
+            "- Exports downloaded: \(.date)",
+            "- Outcome: \(if .failed then "**failed**" else "clean" end)",
+            (.failureReasons[] | "  - \(quoted)"),
+            "",
+            groups(if .baselineDate then "Record errors not seen in the \(.baselineDate) run"
+                   else "Record errors (no baseline to compare against)" end; .newErrorGroups),
+            (if (.drift | length) > 0 then
+              "### Count drift against the \(.baselineDate) run", "",
+              "| Export | Measure | Before | Now | Reason |",
+              "|---|---|---:|---:|---|",
+              (.drift[] | "| \(.source) | \(.measure) | \(.was) | \(.now // "missing") | \(.reason) |"),
+              ""
+             else empty end),
+            "### Totals", "",
+            "| Measure | Count |",
+            "|---|---:|",
+            ([.sources[].counts | to_entries[]] | group_by(.key)
+              | map({key: .[0].key, total: (map(.value) | add)})[]
+              | "| \(.key) | \(.total) |"),
+            "",
+            "### Every record error", "",
+            (.errorGroups | length | tostring) + " group(s); the full list is in the report artifact."
+          ' "$REPORT" > "$RUNNER_TEMP/report.md" 2>/dev/null || {
+            echo "The run produced no report. The tail of its log:"
+            echo
+            echo '```'
+            tail -c 8000 "$PARSE_LOG" 2>/dev/null | tr -d '`' || echo "No log was produced either."
+            echo '```'
+          } > "$RUNNER_TEMP/report.md"
+
+          {
+            echo "## OpenAIP exports"
+            echo
+            cat "$RUNNER_TEMP/report.md"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open or update the issue
+        # Drift files an issue as readily as a new error: an export that quietly empties produces
+        # no errors at all, so the count comparison is the only thing that would ever mention it.
+        if: >-
+          always() && steps.parse.outcome != 'skipped'
+          && (steps.parse.outputs.status != '0' || steps.verdict.outputs.drift != '0')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+
+          {
+            echo "The weekly end-to-end check of OpenAIP's exports found problems."
+            echo
+            echo "[View the run]($RUN_URL) - the \`data-report\` artifact holds the full report"
+            echo "and the tool's log."
+            echo
+            cat "$RUNNER_TEMP/report.md"
+          } > issue-body.md
+
+          # One issue stays open for the check; a later failure comments on it rather than opening
+          # another. The search omits punctuation so GitHub's query parser cannot read it as a
+          # qualifier.
+          title="OpenAIP data watch: end-to-end check failed"
+          number=$(TITLE="$title" gh issue list --state open --search "OpenAIP data watch in:title" \
+            --json number,title --jq 'map(select(.title == env.TITLE)) | .[0].number // empty')
+
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body-file issue-body.md
+          else
+            gh issue create --title "$title" --body-file issue-body.md
+          fi
+
+      - name: Annotate the outcome
+        if: always() && steps.parse.outcome != 'skipped'
+        env:
+          STATUS: ${{ steps.parse.outputs.status }}
+          DRIFT: ${{ steps.verdict.outputs.drift }}
+        run: |
+          set -euo pipefail
+
+          drift=${DRIFT:-0}
+
+          if [ "${STATUS:-1}" != "0" ]; then
+            echo "::error::The exports failed their end-to-end check; an issue has been filed."
+          elif [ "$drift" != "0" ]; then
+            echo "::warning::The exports parsed cleanly but $drift count(s) drifted."
+          else
+            echo "The exports parsed cleanly with no new record errors or count drift."
+          fi

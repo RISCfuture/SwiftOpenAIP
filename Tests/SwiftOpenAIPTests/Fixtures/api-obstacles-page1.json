@@ -1,0 +1,78 @@
+{
+ "limit": 2,
+ "totalCount": 3,
+ "totalPages": 2,
+ "page": 1,
+ "nextPage": 2,
+ "items": [
+  {
+   "_id": "6888ae4aa176cff2c183e932",
+   "osmId": "1815041351",
+   "country": "CH",
+   "createdAt": "2025-07-29T11:19:38.678Z",
+   "createdBy": "openaip-system",
+   "elevation": {
+    "value": 1021,
+    "unit": 0,
+    "referenceDatum": 1
+   },
+   "elevationGeoid": {
+    "geoidHeight": 49,
+    "hae": 1070
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.08709,
+     46.98708
+    ]
+   },
+   "name": "Feldmoos",
+   "osmImportJobId": "7e33729d-3dd3-474c-b84b-ba27afaeb2b6",
+   "osmTags": {
+    "key": "generator:source",
+    "value": "wind",
+    "name": "Feldmoos",
+    "power": "generator"
+   },
+   "osmUpdatedAt": "2026-12-01T02:27:46.836Z",
+   "type": 0,
+   "updatedAt": "2026-12-01T02:27:46.836Z",
+   "updatedBy": "openaip-system"
+  },
+  {
+   "_id": "6888b395bef823e53869acb3",
+   "osmId": "2056839871",
+   "country": "CH",
+   "createdAt": "2025-07-29T11:42:13.772Z",
+   "createdBy": "openaip-system",
+   "elevation": {
+    "value": 406,
+    "unit": 0,
+    "referenceDatum": 1
+   },
+   "elevationGeoid": {
+    "geoidHeight": 47,
+    "hae": 453
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.65557,
+     47.63558
+    ]
+   },
+   "name": "Obstacle",
+   "osmImportJobId": "7e33729d-3dd3-474c-b84b-ba27afaeb2b6",
+   "osmTags": {
+    "key": "generator:source",
+    "value": "wind",
+    "power": "generator"
+   },
+   "osmUpdatedAt": "2026-12-01T03:28:57.054Z",
+   "type": 0,
+   "updatedAt": "2026-12-01T03:28:57.055Z",
+   "updatedBy": "openaip-system"
+  }
+ ]
+}

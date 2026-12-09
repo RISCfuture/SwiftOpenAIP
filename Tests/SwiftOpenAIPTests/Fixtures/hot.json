@@ -1,0 +1,388 @@
+[
+  {
+    "_id": "62614b131eacded7b7bbe1ba",
+    "name": "LOECHERBERG1",
+    "type": 0,
+    "reliability": 2,
+    "occurrence": 1,
+    "category": [
+      1,
+      0
+    ],
+    "country": "DE",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        8.15,
+        48.42306
+      ]
+    },
+    "elevation": {
+      "value": 782,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "timeOfDay": [
+      2,
+      1
+    ],
+    "favTimeOfDay": [
+      1
+    ],
+    "favWindDirection": [
+      3,
+      4,
+      5
+    ],
+    "reqWindDirection": [
+      3,
+      4,
+      5
+    ],
+    "createdAt": "2022-04-21T12:16:19.596Z",
+    "updatedAt": "2022-10-04T15:36:51.735Z",
+    "createdBy": "AUTO-IMPORTER",
+    "updatedBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2",
+    "elevationGeoid": {
+      "geoidHeight": 49.46699599123198,
+      "hae": 831.466995991232
+    },
+    "remarks": "First thermal in the morning."
+  },
+  {
+    "_id": "626142dc1e911989f7b2f22d",
+    "name": "PENTÁGONO",
+    "type": 1,
+    "reliability": 2,
+    "occurrence": 2,
+    "category": [
+      1,
+      0
+    ],
+    "country": "AR",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -68.66404,
+        -31.61098
+      ]
+    },
+    "elevation": {
+      "value": 786,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "timeOfDay": [
+      2,
+      3
+    ],
+    "remarks": "Isolated Recicle Plant in the middle of the desert. Truck activity release hot air",
+    "createdAt": "2022-04-21T11:41:16.783Z",
+    "updatedAt": "2022-04-21T11:41:16.842Z",
+    "createdBy": "AUTO-IMPORTER",
+    "updatedBy": "import-script",
+    "elevationGeoid": {
+      "geoidHeight": 24.697644795189262,
+      "hae": 810.6976447951893
+    }
+  },
+  {
+    "_id": "66531aa7d438d16183e06313",
+    "createdBy": "IfO4MFHsfpcthTF4rrofzVYmfUE2",
+    "createdAt": "2024-05-26T11:19:03.970Z",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedAt": "2024-05-26T15:08:18.803Z",
+    "name": "LES AIGLONS",
+    "type": 1,
+    "reliability": 0,
+    "occurrence": 0,
+    "category": [
+      2
+    ],
+    "country": "BE",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        4.73392,
+        50.79761
+      ]
+    },
+    "elevation": {
+      "value": 85,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 46,
+      "hae": 131
+    },
+    "timeOfDay": [
+      1,
+      2,
+      3
+    ],
+    "remarks": "Set as \"paraglider\" by lack of \"R/C airplane\" definition"
+  },
+  {
+    "_id": "626151bc5e9ded57104534a1",
+    "name": "MUCHETTA (ALBULA)",
+    "type": 0,
+    "reliability": 3,
+    "occurrence": 0,
+    "category": [
+      2,
+      1,
+      0
+    ],
+    "country": "CH",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        9.72297,
+        46.67496
+      ]
+    },
+    "elevation": {
+      "value": 2422,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "timeOfDay": [
+      2,
+      3
+    ],
+    "remarks": "Good thermals",
+    "createdAt": "2022-04-21T12:44:44.676Z",
+    "updatedAt": "2022-04-21T12:44:44.724Z",
+    "createdBy": "AUTO-IMPORTER",
+    "updatedBy": "import-script",
+    "elevationGeoid": {
+      "geoidHeight": 50.75660901203793,
+      "hae": 2472.756609012038
+    }
+  },
+  {
+    "_id": "626144531e911989f7b38c67",
+    "name": "BLOECKEN ALM",
+    "type": 0,
+    "reliability": 2,
+    "occurrence": 0,
+    "category": [
+      2,
+      1,
+      0
+    ],
+    "country": "AT",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        13.07306,
+        47.22806
+      ]
+    },
+    "elevation": {
+      "value": 1837,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "timeOfDay": [
+      2,
+      3
+    ],
+    "createdAt": "2022-04-21T11:47:31.560Z",
+    "updatedAt": "2022-04-21T11:47:31.734Z",
+    "createdBy": "AUTO-IMPORTER",
+    "updatedBy": "import-script",
+    "elevationGeoid": {
+      "geoidHeight": 48.919082348348866,
+      "hae": 1885.9190823483489
+    }
+  },
+  {
+    "_id": "626151b9cb27f4250946795b",
+    "name": "ALP MUNTATSCH",
+    "type": 0,
+    "reliability": 1,
+    "occurrence": 0,
+    "category": [
+      0,
+      1,
+      2
+    ],
+    "country": "CH",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        9.8639,
+        46.54137
+      ]
+    },
+    "elevation": {
+      "value": 2100,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "timeOfDay": [
+      2
+    ],
+    "remarks": "First thermal after winch departure before 13 hours",
+    "createdAt": "2022-04-21T12:44:41.490Z",
+    "updatedAt": "2022-04-21T12:44:41.591Z",
+    "createdBy": "AUTO-IMPORTER",
+    "updatedBy": "import-script",
+    "elevationGeoid": {
+      "geoidHeight": 51.69626444395013,
+      "hae": 2151.69626444395
+    }
+  },
+  {
+    "_id": "62614b0e1eacded7b7bbe13b",
+    "name": "DÜSE",
+    "type": 0,
+    "reliability": 2,
+    "occurrence": 1,
+    "category": [
+      2,
+      1,
+      0
+    ],
+    "country": "DE",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        9.36574,
+        51.53534
+      ]
+    },
+    "elevation": {
+      "value": 300,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "timeOfDay": [
+      2,
+      3
+    ],
+    "remarks": "Best spot is where the fields extend into the woods.",
+    "createdAt": "2022-04-21T12:16:14.072Z",
+    "updatedAt": "2022-04-21T12:16:14.150Z",
+    "createdBy": "AUTO-IMPORTER",
+    "updatedBy": "import-script",
+    "elevationGeoid": {
+      "geoidHeight": 46.176439131731,
+      "hae": 346.176439131731
+    }
+  },
+  {
+    "_id": "62614e87cb27f4250945af55",
+    "name": "STEVIES QUARRY",
+    "type": 0,
+    "reliability": 2,
+    "occurrence": 0,
+    "category": [
+      0,
+      1,
+      2
+    ],
+    "country": "NZ",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        174.98864,
+        -37.12948
+      ]
+    },
+    "elevation": {
+      "value": 68,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "timeOfDay": [
+      2,
+      3
+    ],
+    "remarks": "Quarry often active in afternoon sun.",
+    "createdAt": "2022-04-21T12:31:03.546Z",
+    "updatedAt": "2022-04-21T12:31:03.564Z",
+    "createdBy": "AUTO-IMPORTER",
+    "updatedBy": "import-script",
+    "elevationGeoid": {
+      "geoidHeight": 33.36704204892072,
+      "hae": 101.36704204892072
+    }
+  },
+  {
+    "_id": "62615c87f6123879c971136a",
+    "name": "GOLD HILL",
+    "type": 0,
+    "reliability": 1,
+    "occurrence": 0,
+    "category": [
+      1,
+      0
+    ],
+    "country": "US",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -105.40421,
+        40.06247
+      ]
+    },
+    "elevation": {
+      "value": 2572,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "timeOfDay": [
+      2,
+      3
+    ],
+    "createdAt": "2022-04-21T13:30:47.199Z",
+    "updatedAt": "2022-04-21T13:30:47.247Z",
+    "createdBy": "AUTO-IMPORTER",
+    "updatedBy": "import-script",
+    "elevationGeoid": {
+      "geoidHeight": -14.420422117414233,
+      "hae": 2557.579577882586
+    }
+  },
+  {
+    "_id": "62614b14cb27f425094496db",
+    "name": "MERKUR",
+    "type": 0,
+    "reliability": 2,
+    "occurrence": 2,
+    "category": [
+      1,
+      0
+    ],
+    "country": "DE",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        8.27922,
+        48.76471
+      ]
+    },
+    "elevation": {
+      "value": 650,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "timeOfDay": [
+      2,
+      3,
+      4
+    ],
+    "remarks": "Merkur Paragliding Takeoff with reliable thermals. Sometimes thermals will develop a bit more to the west near the landing site, so if low, search there.",
+    "createdAt": "2022-04-21T12:16:20.377Z",
+    "updatedAt": "2022-04-21T12:16:20.438Z",
+    "createdBy": "AUTO-IMPORTER",
+    "updatedBy": "import-script",
+    "elevationGeoid": {
+      "geoidHeight": 48.81568482317698,
+      "hae": 698.815684823177
+    }
+  }
+]

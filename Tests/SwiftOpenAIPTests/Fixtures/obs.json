@@ -1,0 +1,414 @@
+[
+  {
+    "_id": "68dc6feb54bf8124c657c916",
+    "osmId": "535325657",
+    "country": "AE",
+    "createdAt": "2025-10-01T00:03:55.076Z",
+    "createdBy": "openaip-system",
+    "elevation": {
+      "value": 30,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": -24,
+      "hae": 6
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        56.32211,
+        25.12269
+      ]
+    },
+    "height": {
+      "value": 80,
+      "unit": 0,
+      "referenceDatum": 0
+    },
+    "name": "Nama Tower",
+    "osmImportJobId": "7e33729d-3dd3-474c-b84b-ba27afaeb2b6",
+    "osmTags": {
+      "key": "building",
+      "value": "yes",
+      "building:levels": "20",
+      "height": "80.09",
+      "name": "Nama Tower",
+      "name:en": "Nama Tower"
+    },
+    "osmUpdatedAt": "2026-12-01T05:51:53.715Z",
+    "type": 0,
+    "updatedAt": "2026-12-01T05:51:53.715Z",
+    "updatedBy": "openaip-system"
+  },
+  {
+    "_id": "6a6ddca443c4ffb293c771ab",
+    "osmId": "391158236",
+    "country": "AT",
+    "createdAt": "2026-08-01T11:46:44.865Z",
+    "createdBy": "openaip-system",
+    "elevation": {
+      "value": 157,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 44,
+      "hae": 201
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        16.33961,
+        48.33201
+      ]
+    },
+    "height": {
+      "value": 160,
+      "unit": 0,
+      "referenceDatum": 0
+    },
+    "name": "Obstacle",
+    "osmImportJobId": "7e33729d-3dd3-474c-b84b-ba27afaeb2b6",
+    "osmTags": {
+      "key": "building",
+      "value": "yes",
+      "building:material": "cement_block",
+      "height": "160",
+      "man_made": "chimney"
+    },
+    "osmUpdatedAt": "2026-12-01T02:28:42.801Z",
+    "type": 1,
+    "updatedAt": "2026-12-01T02:28:42.801Z",
+    "updatedBy": "openaip-system"
+  },
+  {
+    "_id": "68dc8fd3008a8d23bb77fdc6",
+    "osmId": "344265081",
+    "country": "AE",
+    "createdAt": "2025-10-01T02:20:03.271Z",
+    "createdBy": "openaip-system",
+    "elevation": {
+      "value": 23,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": -33,
+      "hae": -10
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        54.37555,
+        24.49243
+      ]
+    },
+    "height": {
+      "value": 80,
+      "unit": 0,
+      "referenceDatum": 0
+    },
+    "name": "Union National Bank",
+    "osmImportJobId": "7e33729d-3dd3-474c-b84b-ba27afaeb2b6",
+    "osmTags": {
+      "key": "amenity",
+      "value": "bank",
+      "atm": "yes",
+      "building": "yes",
+      "building:levels": "18",
+      "height": "80",
+      "name": "Union National Bank",
+      "name:en": "Union National Bank"
+    },
+    "osmUpdatedAt": "2026-12-01T01:25:42.151Z",
+    "type": 2,
+    "updatedAt": "2026-12-01T01:25:42.151Z",
+    "updatedBy": "openaip-system"
+  },
+  {
+    "_id": "68895372559527a774ca6b75",
+    "osmId": "7515925804",
+    "country": "AT",
+    "createdAt": "2025-07-29T23:04:18.404Z",
+    "createdBy": "openaip-system",
+    "elevation": {
+      "value": 1381,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 47,
+      "hae": 1428
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        15.58267,
+        47.42438
+      ]
+    },
+    "height": {
+      "value": 117,
+      "unit": 0,
+      "referenceDatum": 0
+    },
+    "name": "Obstacle",
+    "osmImportJobId": "7e33729d-3dd3-474c-b84b-ba27afaeb2b6",
+    "osmTags": {
+      "key": "description",
+      "value": "Windpark Fürstkogel Anlage Vestas V126",
+      "generator:method": "wind_turbine",
+      "generator:output:electricity": "3,45 MW",
+      "generator:source": "wind",
+      "generator:type": "horizontal_axis",
+      "height": "117",
+      "power": "generator",
+      "rotor:diameter": "126"
+    },
+    "osmUpdatedAt": "2026-12-01T05:35:15.500Z",
+    "type": 3,
+    "updatedAt": "2026-12-01T05:35:15.500Z",
+    "updatedBy": "openaip-system"
+  },
+  {
+    "_id": "6888c041990e9ffa7fff4dc3",
+    "osmId": "2309369189",
+    "country": "AR",
+    "createdAt": "2025-07-29T12:36:17.535Z",
+    "createdBy": "openaip-system",
+    "elevation": {
+      "value": 477,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 23,
+      "hae": 500
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -64.40563,
+        -33.10587
+      ]
+    },
+    "height": {
+      "value": 150,
+      "unit": 0,
+      "referenceDatum": 0
+    },
+    "name": "LV16",
+    "osmImportJobId": "7e33729d-3dd3-474c-b84b-ba27afaeb2b6",
+    "osmTags": {
+      "key": "frequency",
+      "value": "1010 kHz",
+      "height": "150",
+      "man_made": "tower",
+      "name": "LV16",
+      "operator": "Radio Río Cuarto",
+      "tower:type": "communication"
+    },
+    "osmUpdatedAt": "2026-12-01T04:01:02.792Z",
+    "type": 4,
+    "updatedAt": "2026-12-01T04:01:02.792Z",
+    "updatedBy": "openaip-system"
+  },
+  {
+    "_id": "688900f0e7a0686950dc037c",
+    "osmId": "3593860859",
+    "country": "AR",
+    "createdAt": "2025-07-29T17:12:16.627Z",
+    "createdBy": "openaip-system",
+    "elevation": {
+      "value": 136,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 13,
+      "hae": 149
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -65.2296,
+        -43.09106
+      ]
+    },
+    "name": "Obstacle",
+    "osmImportJobId": "7e33729d-3dd3-474c-b84b-ba27afaeb2b6",
+    "osmTags": {
+      "key": "frequency",
+      "value": "50",
+      "generator:method": "wind_turbine",
+      "generator:output:electricity": "yes",
+      "generator:source": "wind",
+      "generator:type": "horizontal_axis",
+      "power": "generator"
+    },
+    "osmUpdatedAt": "2026-12-01T02:39:38.604Z",
+    "type": 3,
+    "updatedAt": "2026-12-01T02:39:38.604Z",
+    "updatedBy": "openaip-system"
+  },
+  {
+    "_id": "697ee94c9c339ad27ba7ed33",
+    "osmId": "220103600",
+    "country": "FR",
+    "createdAt": "2026-02-01T05:49:00.083Z",
+    "createdBy": "openaip-system",
+    "elevation": {
+      "value": 22,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 47,
+      "hae": 69
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.32999,
+        47.8379
+      ]
+    },
+    "height": {
+      "value": 85,
+      "unit": 0,
+      "referenceDatum": 0
+    },
+    "name": "Église Notre-Dame de l'Assomption",
+    "osmImportJobId": "7e33729d-3dd3-474c-b84b-ba27afaeb2b6",
+    "osmTags": {
+      "key": "amenity",
+      "value": "place_of_worship",
+      "building": "church",
+      "denomination": "catholic",
+      "height": "85",
+      "name": "Église Notre-Dame de l'Assomption",
+      "ref:FR:CEF": "72264_01",
+      "ref:clochers": {
+        "org": "72264"
+      },
+      "religion": "christian",
+      "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre ; mise à jour : 2008"
+    },
+    "osmUpdatedAt": "2026-12-01T06:52:38.674Z",
+    "type": 2,
+    "updatedAt": "2026-12-01T06:52:38.674Z",
+    "updatedBy": "openaip-system"
+  },
+  {
+    "_id": "6888ae4aa176cff2c183e932",
+    "osmId": "1815041351",
+    "country": "CH",
+    "createdAt": "2025-07-29T11:19:38.678Z",
+    "createdBy": "openaip-system",
+    "elevation": {
+      "value": 1021,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 49,
+      "hae": 1070
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        8.08709,
+        46.98708
+      ]
+    },
+    "name": "Feldmoos",
+    "osmImportJobId": "7e33729d-3dd3-474c-b84b-ba27afaeb2b6",
+    "osmTags": {
+      "key": "generator:source",
+      "value": "wind",
+      "name": "Feldmoos",
+      "power": "generator"
+    },
+    "osmUpdatedAt": "2026-12-01T02:27:46.836Z",
+    "type": 0,
+    "updatedAt": "2026-12-01T02:27:46.836Z",
+    "updatedBy": "openaip-system"
+  },
+  {
+    "_id": "6888ac95a176cff2c183cf31",
+    "osmId": "5007401450",
+    "country": "US",
+    "createdAt": "2025-07-29T11:12:21.478Z",
+    "createdBy": "openaip-system",
+    "elevation": {
+      "value": 108,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": -25,
+      "hae": 83
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -98.42673,
+        26.52212
+      ]
+    },
+    "name": "Obstacle",
+    "osmImportJobId": "7e33729d-3dd3-474c-b84b-ba27afaeb2b6",
+    "osmTags": {
+      "key": "generator:method",
+      "value": "wind_turbine",
+      "generator:output:electricity": "2.0 MW",
+      "generator:source": "wind",
+      "generator:type": "horizontal_axis",
+      "manufacturer": "Vestas",
+      "manufacturer:type": "V110-2.0 MW",
+      "operator": "EDP",
+      "power": "generator",
+      "rotor:diameter": "110 m"
+    },
+    "osmUpdatedAt": "2026-12-01T04:51:01.082Z",
+    "type": 0,
+    "updatedAt": "2026-12-01T04:51:01.082Z",
+    "updatedBy": "openaip-system"
+  },
+  {
+    "_id": "688917be9219819c844a4198",
+    "osmId": "7184113109",
+    "country": "AZ",
+    "createdAt": "2025-07-29T18:49:34.838Z",
+    "createdBy": "openaip-system",
+    "elevation": {
+      "value": -18,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": -12,
+      "hae": -30
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        49.4389,
+        40.7285
+      ]
+    },
+    "name": "Obstacle",
+    "osmImportJobId": "7e33729d-3dd3-474c-b84b-ba27afaeb2b6",
+    "osmTags": {
+      "key": "generator:method",
+      "value": "wind_turbine",
+      "generator:source": "wind",
+      "power": "generator"
+    },
+    "osmUpdatedAt": "2026-12-01T05:35:26.768Z",
+    "type": 0,
+    "updatedAt": "2026-12-01T05:35:26.768Z",
+    "updatedBy": "openaip-system"
+  }
+]

@@ -1,0 +1,493 @@
+[
+  {
+    "_id": "667827c3eb2c3802ad565703",
+    "osmId": "182989546",
+    "combustion": false,
+    "country": "DE",
+    "createdAt": "2024-06-23T13:48:51.033Z",
+    "createdBy": "openaip-system",
+    "electric": false,
+    "elevation": {
+      "value": 470,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.07929,
+        48.05814
+      ]
+    },
+    "images": [
+      {
+        "filename": "667827c3eb2c3802ad565703_1719166098677.jpeg",
+        "description": "Club house and parking area",
+        "_id": "6678649364e6c6aa74db4414"
+      }
+    ],
+    "name": "MFG Steinhöring e.V.",
+    "osmTags": {
+      "key": "leisure",
+      "value": "pitch",
+      "name": "MFG Steinhöring e.V.",
+      "sport": "model_aerodrome",
+      "website": "http://s330826381.website-start.de/"
+    },
+    "osmUpdatedAt": "2026-12-06T00:02:20.778Z",
+    "permittedAltitude": {
+      "value": 120,
+      "unit": 0,
+      "referenceDatum": 0
+    },
+    "turbine": false,
+    "updatedAt": "2026-12-06T00:02:20.778Z",
+    "updatedBy": "openaip-system",
+    "elevationGeoid": {
+      "geoidHeight": 45,
+      "hae": 515
+    },
+    "osmImportJobId": "77ef87ca-3357-486f-85a8-3bd474479e98"
+  },
+  {
+    "_id": "6a57976ab3cd1ce48f1dea58",
+    "createdBy": "381897205239299283",
+    "createdAt": "2026-07-15T14:21:30.048Z",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedAt": "2026-07-16T05:38:30.539Z",
+    "name": "Emmerich Modellflug Club",
+    "operator": "Aero Club Emmerich, abt. Modellflug",
+    "electric": true,
+    "combustion": true,
+    "turbine": false,
+    "permittedAltitude": {
+      "value": 800,
+      "unit": 0,
+      "referenceDatum": 0
+    },
+    "country": "DE",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        6.15249,
+        51.86658
+      ]
+    },
+    "elevation": {
+      "value": 16,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 44,
+      "hae": 60
+    },
+    "hoursOfOperation": {
+      "remarks": "Weekends mostly F-Schlepp, rest of the week anything.  \nhttps://emmerichmodellflug.club"
+    },
+    "remarks": "No flying above rail tracks /neighbors. \nAirspace is to the west in the Netherlands and to the North up to the road. \nYes it's complicated, we've been there for 45 years. It works, it's legal.  "
+  },
+  {
+    "_id": "687756139cedf1f16ae094ae",
+    "name": "Landesmodellbauschule Viechtwang ",
+    "operator": "Landesmodellbauschule Viechtwang ",
+    "electric": true,
+    "combustion": true,
+    "turbine": false,
+    "permittedAltitude": {
+      "value": 120,
+      "unit": 0,
+      "referenceDatum": 0
+    },
+    "country": "AT",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        14.0495,
+        47.98827
+      ]
+    },
+    "elevation": {
+      "value": 464,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "createdAt": "2025-07-16T07:35:06.693Z",
+    "updatedAt": "2025-07-16T07:37:18.400Z",
+    "createdBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2",
+    "updatedBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2",
+    "images": [
+      {
+        "filename": "687756139cedf1f16ae094ae_1752651428520.jpeg",
+        "_id": "687756a59cedf1f16ae0a23c"
+      },
+      {
+        "filename": "687756139cedf1f16ae094ae_1752651429165.jpeg",
+        "_id": "687756a59cedf1f16ae0a23d"
+      }
+    ]
+  },
+  {
+    "_id": "6675c97993a09902558b627a",
+    "osmId": "369622331",
+    "combustion": false,
+    "country": "AU",
+    "createdAt": "2024-06-21T18:42:01.536Z",
+    "createdBy": "openaip-system",
+    "electric": true,
+    "elevation": {
+      "value": 25,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 23,
+      "hae": 48
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        150.9543,
+        -33.77934
+      ]
+    },
+    "name": "PRCAC Model Aerodrome",
+    "operator": "Parramatta Radio Control Aircraft Club",
+    "osmTags": {
+      "key": "club",
+      "value": "sport",
+      "leisure": "park",
+      "model_aerodrome:combustion": "no",
+      "model_aerodrome:electric": "yes",
+      "model_aerodrome:heli": "yes",
+      "name": "PRCAC Model Aerodrome",
+      "operator": "Parramatta Radio Control Aircraft Club",
+      "sport": "model_aerodrome",
+      "website:official": "http://forum.rcflyingclub.com/"
+    },
+    "osmUpdatedAt": "2026-12-06T00:05:35.517Z",
+    "permittedAltitude": {
+      "value": 120,
+      "unit": 0,
+      "referenceDatum": 0
+    },
+    "turbine": false,
+    "updatedAt": "2026-12-06T00:05:35.517Z",
+    "updatedBy": "openaip-system",
+    "website": "http://forum.rcflyingclub.com/",
+    "osmImportJobId": "77ef87ca-3357-486f-85a8-3bd474479e98"
+  },
+  {
+    "_id": "67dda59eef67dbd6351f5a46",
+    "name": "Tri-State Modelers",
+    "operator": "Tri-State Modelers",
+    "electric": true,
+    "combustion": true,
+    "turbine": true,
+    "permittedAltitude": {
+      "value": 400,
+      "unit": 1,
+      "referenceDatum": 0
+    },
+    "country": "US",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -90.72909,
+        42.4756
+      ]
+    },
+    "elevation": {
+      "value": 254,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "hoursOfOperation": {
+      "remarks": "FAA Approved FRIA"
+    },
+    "createdAt": "2025-03-23T09:10:09.775Z",
+    "updatedAt": "2025-03-23T09:10:09.777Z",
+    "createdBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2",
+    "updatedBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2"
+  },
+  {
+    "_id": "678f10ff996a5c7da1ee3d59",
+    "createdBy": "303554094017071460",
+    "createdAt": "2025-01-21T03:14:07.068Z",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedAt": "2025-01-21T06:51:56.179Z",
+    "name": "The Rocket Pasture",
+    "operator": "Tripoli Rocket Association - Kloudbusters",
+    "electric": false,
+    "combustion": true,
+    "turbine": false,
+    "permittedAltitude": {
+      "value": 50000,
+      "unit": 1,
+      "referenceDatum": 0
+    },
+    "country": "US",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -97.73993,
+        37.16819
+      ]
+    },
+    "elevation": {
+      "value": 381,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": -29,
+      "hae": 352
+    },
+    "remarks": "This is a location for launch of high-powered hobby rockets. A near-monthly fun fun fly and other scheduled events restrict the airspace while the range is live. Their website: https://kloudbusters.org/content.aspx?page_id=22&club_id=325948&module_id=557608"
+  },
+  {
+    "_id": "6b05f83a2ff09bcbde93260f",
+    "name": "Pente du Semnoz",
+    "operator": "Les Blaireaux AirModel",
+    "electric": true,
+    "combustion": false,
+    "turbine": false,
+    "permittedAltitude": {
+      "value": 685,
+      "unit": 1,
+      "referenceDatum": 0
+    },
+    "country": "FR",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        6.09417,
+        45.78694
+      ]
+    },
+    "elevation": {
+      "value": 1649,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "createdAt": "2026-11-25T06:36:46.851Z",
+    "updatedAt": "2026-11-25T06:36:46.852Z",
+    "createdBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2",
+    "updatedBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2"
+  },
+  {
+    "_id": "66771f25a3fadb9867ae5118",
+    "createdBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2",
+    "createdAt": "2024-06-22T18:59:49.501Z",
+    "updatedBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2",
+    "updatedAt": "2024-06-24T16:26:40.533Z",
+    "name": "HAMME-MILLE",
+    "electric": true,
+    "combustion": true,
+    "turbine": false,
+    "permittedAltitude": {
+      "value": 275,
+      "unit": 0,
+      "referenceDatum": 0
+    },
+    "country": "BE",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        4.73392,
+        50.79761
+      ]
+    },
+    "elevation": {
+      "value": 85,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 45,
+      "hae": 130
+    },
+    "operator": "Les Aiglons, cercle aéromodéliste",
+    "remarks": "This field is part of the experimental elevation to 900 ft for five RC airfields, during week-end and holidays, spanning the period from June 15th to December 28th 2024. Other fields enrolled in this experiment are Lichtervelde, Rognee, Longvilly and Tielt."
+  },
+  {
+    "_id": "6b0b345ad979139c103f195f",
+    "createdBy": "401644619814704647",
+    "createdAt": "2026-11-28T20:06:50.851Z",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedAt": "2026-11-29T07:50:11.121Z",
+    "name": "OCMA - Bob Swenson Memorial Field",
+    "electric": true,
+    "combustion": true,
+    "turbine": false,
+    "permittedAltitude": {
+      "value": 400,
+      "unit": 1,
+      "referenceDatum": 0
+    },
+    "country": "US",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -117.69579,
+        33.77123
+      ]
+    },
+    "elevation": {
+      "value": 248,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": -34,
+      "hae": 214
+    },
+    "hoursOfOperation": {
+      "remarks": "https://flyocma.com/about/"
+    }
+  },
+  {
+    "_id": "6906a1026686705ff150ddce",
+    "osmId": "233383790",
+    "combustion": true,
+    "country": "AT",
+    "createdAt": "2025-11-02T00:08:34.604Z",
+    "createdBy": "openaip-system",
+    "electric": true,
+    "elevation": {
+      "value": 497,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "elevationGeoid": {
+      "geoidHeight": 45,
+      "hae": 542
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        13.76321,
+        47.95667
+      ]
+    },
+    "name": "MFC Ikarus",
+    "osmImportJobId": "77ef87ca-3357-486f-85a8-3bd474479e98",
+    "osmTags": {
+      "key": "alt_name",
+      "value": "MFC-Ikarus Ohlsdorf",
+      "leisure": "pitch",
+      "model_aerodrome:combustion": "yes",
+      "model_aerodrome:electric": "yes",
+      "model_aerodrome:heli": "yes",
+      "model_aerodrome:turbine": "yes",
+      "name": "MFC Ikarus",
+      "sport": "model_aerodrome",
+      "website": "http://www.mfc-ikarus-ohlsdorf.at"
+    },
+    "osmUpdatedAt": "2026-12-06T00:00:57.757Z",
+    "permittedAltitude": {
+      "value": 120,
+      "unit": 0,
+      "referenceDatum": 0
+    },
+    "turbine": true,
+    "updatedAt": "2026-12-06T00:00:57.757Z",
+    "updatedBy": "openaip-system"
+  },
+  {
+    "_id": "66771fa08cf35de49548d962",
+    "createdBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2",
+    "createdAt": "2024-06-22T19:01:52.158Z",
+    "updatedBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2",
+    "updatedAt": "2024-07-18T14:37:25.542Z",
+    "name": "TIELT",
+    "electric": true,
+    "combustion": false,
+    "turbine": false,
+    "permittedAltitude": {
+      "value": 275,
+      "unit": 0,
+      "referenceDatum": 0
+    },
+    "country": "BE",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        4.91306,
+        50.91056
+      ]
+    },
+    "elevation": {
+      "value": 59,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "operator": "Light Model Aero Club",
+    "remarks": "This field is part of the experimental elevation to 900 ft for five RC airfields, during week-end and holidays, spanning the period from June 15th to December 28th 2024. Other fields enrolled in this experiment are Lichtervelde, Rognee, Longvilly and Hamme-Mille.",
+    "elevationGeoid": {
+      "geoidHeight": 45,
+      "hae": 104
+    }
+  },
+  {
+    "_id": "66771f5aa3fadb9867ae55de",
+    "createdBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2",
+    "createdAt": "2024-06-22T19:00:42.633Z",
+    "updatedBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2",
+    "updatedAt": "2024-06-24T16:27:11.833Z",
+    "name": "LONGVILLY",
+    "electric": true,
+    "combustion": true,
+    "turbine": false,
+    "permittedAltitude": {
+      "value": 275,
+      "unit": 0,
+      "referenceDatum": 0
+    },
+    "country": "BE",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        5.78722,
+        50.04444
+      ]
+    },
+    "elevation": {
+      "value": 537,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "remarks": "This field is part of the experimental elevation to 900 ft for five RC airfields, during week-end and holidays, spanning the period from June 15th to December 28th 2024. Other fields enrolled in this experiment are Lichtervelde, Rognee, Hamme-Mille and Tielt."
+  },
+  {
+    "_id": "66771b48bf57628a65999e53",
+    "createdBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2",
+    "createdAt": "2024-06-22T18:43:20.852Z",
+    "updatedBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2",
+    "updatedAt": "2024-06-24T16:24:30.798Z",
+    "name": "LICHTERVELDE",
+    "electric": true,
+    "combustion": true,
+    "turbine": false,
+    "permittedAltitude": {
+      "value": 275,
+      "unit": 0,
+      "referenceDatum": 0
+    },
+    "country": "BE",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        3.16194,
+        51.065
+      ]
+    },
+    "elevation": {
+      "value": 10,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "operator": "MODELVLIEGCLUB BLERIOT vzw",
+    "remarks": "This field is part of the experimental elevation to 900 ft for five RC airfields, during week-end and holidays, spanning the period from June 15th to December 28th 2024. Other fields enrolled in this experiment are Hamme-Mille, Rognee, Longvilly and Tielt."
+  }
+]

@@ -1,0 +1,2884 @@
+[
+  {
+    "_id": "6ad711767ed56a8bdfc821a3",
+    "createdBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "createdAt": "2026-10-20T07:00:06.173Z",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedAt": "2026-10-20T07:58:51.374Z",
+    "name": "ZRT PEGOUD",
+    "dataIngestion": false,
+    "type": 1,
+    "icaoClass": 8,
+    "activity": 0,
+    "onDemand": true,
+    "onRequest": false,
+    "byNotam": true,
+    "specialAgreement": false,
+    "requestCompliance": false,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            6.33917,
+            43.97056
+          ],
+          [
+            6.17056,
+            43.97028
+          ],
+          [
+            6.17167,
+            43.90778
+          ],
+          [
+            6.20361,
+            43.8975
+          ],
+          [
+            6.20083,
+            43.82694
+          ],
+          [
+            6.22056,
+            43.76083
+          ],
+          [
+            6.34,
+            43.75278
+          ],
+          [
+            6.33917,
+            43.97056
+          ]
+        ]
+      ]
+    },
+    "country": "FR",
+    "upperLimit": {
+      "value": 105,
+      "unit": 6,
+      "referenceDatum": 2
+    },
+    "lowerLimit": {
+      "value": 2000,
+      "unit": 1,
+      "referenceDatum": 0
+    },
+    "activeFrom": "2026-12-01T07:00:00.000Z",
+    "activeUntil": "2027-02-23T23:59:00.000Z",
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ],
+      "remarks": "December 2026 1, 3, 8 7:00 a.m.–12:00 p.m.\nFebruary 2027 2, 9, 11, 22, 23 7:00 a.m.–12:00 p.m.; 3:00 PM–11:59 PM"
+    },
+    "remarks": "AIP SUP 226/26",
+    "deletable": true
+  },
+  {
+    "_id": "67dbee12a7f2a48e4ee054ec",
+    "createdBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "createdAt": "2025-03-20T10:29:38.724Z",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedAt": "2026-11-18T12:22:58.349Z",
+    "name": "TMZ ETMN HX",
+    "dataIngestion": true,
+    "type": 5,
+    "icaoClass": 4,
+    "activity": 0,
+    "onDemand": true,
+    "onRequest": false,
+    "byNotam": false,
+    "specialAgreement": false,
+    "requestCompliance": false,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            8.36139,
+            53.785
+          ],
+          [
+            8.39389,
+            53.68611
+          ],
+          [
+            8.95583,
+            53.75222
+          ],
+          [
+            8.92361,
+            53.84944
+          ],
+          [
+            8.36139,
+            53.785
+          ]
+        ]
+      ]
+    },
+    "country": "DE",
+    "upperLimit": {
+      "value": 5000,
+      "unit": 1,
+      "referenceDatum": 1
+    },
+    "lowerLimit": {
+      "value": 1000,
+      "unit": 1,
+      "referenceDatum": 1
+    },
+    "frequencies": [
+      {
+        "value": "123.300",
+        "primary": true,
+        "unit": 2,
+        "name": "NORDHOLZ RADAR",
+        "_id": "6afd985109f845bb3146e33f"
+      }
+    ],
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "transponderSettings": [
+      {
+        "code": "4460",
+        "primary": true
+      }
+    ],
+    "deletable": true
+  },
+  {
+    "_id": "6ae01b9025eb1e53f29c3d4c",
+    "createdBy": "LOuseTNd7BY5s8qxorgxBfWBnom1",
+    "createdAt": "2026-10-27T03:33:36.826Z",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedAt": "2026-11-05T14:13:04.601Z",
+    "name": "NZG854 BRANCH RIVER",
+    "dataIngestion": false,
+    "type": 21,
+    "icaoClass": 6,
+    "activity": 5,
+    "onDemand": false,
+    "onRequest": true,
+    "byNotam": false,
+    "specialAgreement": true,
+    "requestCompliance": false,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            172.98472,
+            -41.79917
+          ],
+          [
+            172.93806,
+            -41.87583
+          ],
+          [
+            172.91667,
+            -41.975
+          ],
+          [
+            173.13806,
+            -41.99861
+          ],
+          [
+            173.21944,
+            -41.90333
+          ],
+          [
+            173.26167,
+            -41.75278
+          ],
+          [
+            173.14694,
+            -41.74889
+          ],
+          [
+            173.14333,
+            -41.81611
+          ],
+          [
+            172.98472,
+            -41.79917
+          ]
+        ]
+      ]
+    },
+    "country": "NZ",
+    "upperLimit": {
+      "value": 9500,
+      "unit": 1,
+      "referenceDatum": 1
+    },
+    "lowerLimit": {
+      "value": 10500,
+      "unit": 1,
+      "referenceDatum": 1
+    },
+    "activeFrom": "2026-10-28T11:00:00.000Z",
+    "activeUntil": "2027-04-30T12:00:00.000Z",
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ],
+      "remarks": "Activation by ATC Approval during daylight hours"
+    },
+    "deletable": true
+  },
+  {
+    "_id": "6a185d685dd777f6d82519ea",
+    "createdBy": "371764682341485184",
+    "createdAt": "2026-05-28T15:21:12.239Z",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedAt": "2026-05-29T19:42:47.737Z",
+    "name": "SHANNON UIR/UTA",
+    "dataIngestion": false,
+    "type": 35,
+    "icaoClass": 2,
+    "activity": 0,
+    "onDemand": false,
+    "onRequest": false,
+    "byNotam": false,
+    "specialAgreement": false,
+    "requestCompliance": false,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -6.91667,
+            55.33333
+          ],
+          [
+            -7.33333,
+            55.41667
+          ],
+          [
+            -8.25,
+            55.33333
+          ],
+          [
+            -9,
+            54.75
+          ],
+          [
+            -10,
+            54.56667
+          ],
+          [
+            -15,
+            54
+          ],
+          [
+            -15,
+            51
+          ],
+          [
+            -8,
+            51
+          ],
+          [
+            -5.5,
+            52.33333
+          ],
+          [
+            -5.5,
+            53.91667
+          ],
+          [
+            -8.16667,
+            54.41667
+          ],
+          [
+            -6.91667,
+            55.33333
+          ]
+        ]
+      ]
+    },
+    "country": "IE",
+    "upperLimit": {
+      "value": 0,
+      "unit": 1,
+      "referenceDatum": 0
+    },
+    "lowerLimit": {
+      "value": 245,
+      "unit": 6,
+      "referenceDatum": 2
+    },
+    "frequencies": [
+      {
+        "value": "131.150",
+        "primary": true,
+        "unit": 2,
+        "name": "SHANNON CONTROL",
+        "remarks": "131.150MHz at or North of the line joining TOBOR and SLANY",
+        "_id": "6a185d685dd777f6d82519eb"
+      },
+      {
+        "value": "132.150",
+        "primary": true,
+        "unit": 2,
+        "name": "SHANNON CONTROL",
+        "remarks": "132.150MHz South of the line joining TOBOR and SLANY.",
+        "_id": "6a185d685dd777f6d82519ec"
+      }
+    ],
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "remarks": "FL245/ FL 660 - Class C\nFL660/ UNL - Class G",
+    "deletable": true
+  },
+  {
+    "_id": "69bb951a51e402d2a077d7ab",
+    "createdBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "createdAt": "2026-03-19T06:18:02.980Z",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedAt": "2026-11-08T09:24:56.700Z",
+    "name": "TMA DUEBENDORF 1",
+    "dataIngestion": true,
+    "type": 7,
+    "icaoClass": 3,
+    "activity": 0,
+    "onDemand": false,
+    "onRequest": false,
+    "byNotam": false,
+    "specialAgreement": false,
+    "requestCompliance": false,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            8.83306,
+            47.38528
+          ],
+          [
+            8.80889,
+            47.33472
+          ],
+          [
+            8.87528,
+            47.31083
+          ],
+          [
+            8.90667,
+            47.37972
+          ],
+          [
+            8.83306,
+            47.38528
+          ]
+        ]
+      ]
+    },
+    "country": "CH",
+    "upperLimit": {
+      "value": 100,
+      "unit": 6,
+      "referenceDatum": 2
+    },
+    "lowerLimit": {
+      "value": 3500,
+      "unit": 1,
+      "referenceDatum": 1
+    },
+    "frequencies": [
+      {
+        "value": "118.975",
+        "primary": false,
+        "unit": 2,
+        "name": "DUEBENDORF TOWER",
+        "_id": "6af037e18a6c329483127c79"
+      }
+    ],
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "deletable": true,
+    "lowerLimitMin": {
+      "value": 700,
+      "unit": 1,
+      "referenceDatum": 0
+    }
+  },
+  {
+    "_id": "6904b7822490279ce0f8ac5d",
+    "createdBy": "343335871795179081",
+    "createdAt": "2025-10-31T13:20:02.180Z",
+    "updatedBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2",
+    "updatedAt": "2025-11-01T09:11:01.661Z",
+    "name": "SECTOR GOBI",
+    "dataIngestion": false,
+    "type": 26,
+    "icaoClass": 0,
+    "activity": 0,
+    "onDemand": false,
+    "onRequest": false,
+    "byNotam": false,
+    "specialAgreement": false,
+    "requestCompliance": false,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            104.17667,
+            46.8025
+          ],
+          [
+            102.80472,
+            47.08472
+          ],
+          [
+            100.84333,
+            43.78028
+          ],
+          [
+            100.84333,
+            42.62333
+          ],
+          [
+            101.21861,
+            42.52972
+          ],
+          [
+            101.41056,
+            42.54472
+          ],
+          [
+            101.52472,
+            42.53722
+          ],
+          [
+            101.6375,
+            42.51528
+          ],
+          [
+            101.73528,
+            42.46111
+          ],
+          [
+            101.88639,
+            42.27778
+          ],
+          [
+            101.97417,
+            42.20778
+          ],
+          [
+            102.03389,
+            42.18444
+          ],
+          [
+            103.07333,
+            42.00444
+          ],
+          [
+            103.10417,
+            41.99361
+          ],
+          [
+            103.39806,
+            41.87639
+          ],
+          [
+            103.69139,
+            41.75917
+          ],
+          [
+            103.72083,
+            41.75556
+          ],
+          [
+            104.50056,
+            41.87056
+          ],
+          [
+            104.49778,
+            41.66556
+          ],
+          [
+            104.50472,
+            41.65639
+          ],
+          [
+            104.60111,
+            41.64528
+          ],
+          [
+            104.89222,
+            41.64472
+          ],
+          [
+            104.91361,
+            41.63833
+          ],
+          [
+            104.93528,
+            41.62222
+          ],
+          [
+            104.97361,
+            41.58611
+          ],
+          [
+            105.01472,
+            41.59611
+          ],
+          [
+            105.20083,
+            41.74333
+          ],
+          [
+            105.21806,
+            41.74833
+          ],
+          [
+            105.27444,
+            41.75528
+          ],
+          [
+            105.32583,
+            41.77667
+          ],
+          [
+            105.34444,
+            41.78111
+          ],
+          [
+            105.35806,
+            41.78583
+          ],
+          [
+            105.4025,
+            41.81139
+          ],
+          [
+            105.47361,
+            41.84028
+          ],
+          [
+            105.86833,
+            41.99333
+          ],
+          [
+            106.31806,
+            42.14
+          ],
+          [
+            106.76778,
+            42.28639
+          ],
+          [
+            108.17722,
+            42.45417
+          ],
+          [
+            108.23472,
+            42.45
+          ],
+          [
+            108.31972,
+            42.4325
+          ],
+          [
+            108.53639,
+            42.435
+          ],
+          [
+            108.79667,
+            42.39833
+          ],
+          [
+            108.82833,
+            42.4
+          ],
+          [
+            108.8625,
+            42.40861
+          ],
+          [
+            108.96111,
+            42.4475
+          ],
+          [
+            108.99444,
+            42.44944
+          ],
+          [
+            109.25333,
+            42.42583
+          ],
+          [
+            109.28028,
+            42.42806
+          ],
+          [
+            109.32833,
+            42.44028
+          ],
+          [
+            109.485,
+            42.44917
+          ],
+          [
+            109.49,
+            42.45111
+          ],
+          [
+            109.49361,
+            42.455
+          ],
+          [
+            109.5,
+            42.46306
+          ],
+          [
+            109.50472,
+            42.46472
+          ],
+          [
+            109.51028,
+            42.46472
+          ],
+          [
+            109.51806,
+            42.46722
+          ],
+          [
+            109.66722,
+            42.54889
+          ],
+          [
+            109.9125,
+            42.62861
+          ],
+          [
+            109.98722,
+            42.63639
+          ],
+          [
+            110.0425,
+            42.63583
+          ],
+          [
+            110.06,
+            42.63833
+          ],
+          [
+            110.07472,
+            42.64333
+          ],
+          [
+            110.08417,
+            42.65
+          ],
+          [
+            110.09306,
+            42.65778
+          ],
+          [
+            110.10556,
+            42.66667
+          ],
+          [
+            110.13972,
+            42.6825
+          ],
+          [
+            110.40667,
+            42.76833
+          ],
+          [
+            110.42472,
+            42.785
+          ],
+          [
+            110.44917,
+            42.83722
+          ],
+          [
+            110.47333,
+            42.85472
+          ],
+          [
+            110.56667,
+            42.91056
+          ],
+          [
+            110.60806,
+            42.94444
+          ],
+          [
+            110.64083,
+            42.98778
+          ],
+          [
+            110.66556,
+            43.03722
+          ],
+          [
+            110.68,
+            43.0575
+          ],
+          [
+            110.79694,
+            43.14889
+          ],
+          [
+            110.93361,
+            43.2875
+          ],
+          [
+            110.97333,
+            43.31556
+          ],
+          [
+            111.09583,
+            43.36639
+          ],
+          [
+            111.33833,
+            43.43806
+          ],
+          [
+            111.40139,
+            43.47528
+          ],
+          [
+            111.42861,
+            43.48389
+          ],
+          [
+            111.46056,
+            43.51056
+          ],
+          [
+            109.8925,
+            44.40833
+          ],
+          [
+            106.82667,
+            46.37861
+          ],
+          [
+            106.40333,
+            46.40889
+          ],
+          [
+            105.88722,
+            46.44639
+          ],
+          [
+            105.405,
+            46.54667
+          ],
+          [
+            104.17667,
+            46.8025
+          ]
+        ]
+      ]
+    },
+    "country": "MN",
+    "upperLimit": {
+      "value": 14600,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "lowerLimit": {
+      "value": 6150,
+      "unit": 0,
+      "referenceDatum": 1
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "deletable": true
+  },
+  {
+    "_id": "63106370bbae18337e6f43da",
+    "name": "FA-D125 PHALABORWA FLYING TRAINING AREA",
+    "type": 2,
+    "icaoClass": 8,
+    "activity": 0,
+    "onDemand": false,
+    "onRequest": false,
+    "byNotam": false,
+    "specialAgreement": false,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            31.07083,
+            -23.81667
+          ],
+          [
+            31,
+            -23.80972
+          ],
+          [
+            30.90556,
+            -23.92222
+          ],
+          [
+            31.09167,
+            -23.92083
+          ],
+          [
+            31.07083,
+            -23.81667
+          ]
+        ]
+      ]
+    },
+    "country": "ZA",
+    "upperLimit": {
+      "value": 6000,
+      "unit": 1,
+      "referenceDatum": 1
+    },
+    "lowerLimit": {
+      "value": 0,
+      "unit": 1,
+      "referenceDatum": 0
+    },
+    "createdAt": "2022-09-01T07:46:56.711Z",
+    "updatedAt": "2023-03-10T11:01:48.236Z",
+    "createdBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedBy": "openaip-system",
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "frequencies": [
+      {
+        "_id": "6b18c62c2715622f9c15d388",
+        "value": "119.000",
+        "unit": 2,
+        "primary": true
+      },
+      {
+        "_id": "6b18c62c2715622f9c15d389",
+        "value": "123.300",
+        "unit": 2,
+        "primary": false
+      }
+    ],
+    "requestCompliance": false,
+    "dataIngestion": true,
+    "deletable": true
+  },
+  {
+    "_id": "6ab589afc39e8b93121fcf7d",
+    "createdBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "createdAt": "2026-09-24T20:35:59.986Z",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedAt": "2026-09-24T20:36:22.329Z",
+    "name": "ASTURIAS AD",
+    "dataIngestion": false,
+    "type": 18,
+    "icaoClass": 8,
+    "activity": 6,
+    "onDemand": false,
+    "onRequest": false,
+    "byNotam": false,
+    "specialAgreement": false,
+    "requestCompliance": false,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -5.83778,
+            43.54222
+          ],
+          [
+            -5.85917,
+            43.55556
+          ],
+          [
+            -5.88444,
+            43.55722
+          ],
+          [
+            -5.91611,
+            43.56194
+          ],
+          [
+            -5.91083,
+            43.55361
+          ],
+          [
+            -5.83778,
+            43.54222
+          ]
+        ]
+      ]
+    },
+    "country": "ES",
+    "upperLimit": {
+      "value": 120,
+      "unit": 0,
+      "referenceDatum": 0
+    },
+    "lowerLimit": {
+      "value": 0,
+      "unit": 1,
+      "referenceDatum": 0
+    },
+    "activeFrom": "2026-05-14T00:01:00.000Z",
+    "activeUntil": "2027-05-14T23:59:00.000Z",
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "remarks": "SUP 095/26",
+    "deletable": true
+  },
+  {
+    "_id": "6261449c1e911989f7b3a199",
+    "name": "MOORSELE PARA",
+    "type": 28,
+    "icaoClass": 8,
+    "onDemand": false,
+    "onRequest": false,
+    "byNotam": false,
+    "specialAgreement": false,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            3.14722,
+            50.88609
+          ],
+          [
+            3.15467,
+            50.88576
+          ],
+          [
+            3.16196,
+            50.88476
+          ],
+          [
+            3.16896,
+            50.88313
+          ],
+          [
+            3.17553,
+            50.88089
+          ],
+          [
+            3.18152,
+            50.87809
+          ],
+          [
+            3.18684,
+            50.87479
+          ],
+          [
+            3.19136,
+            50.87104
+          ],
+          [
+            3.19499,
+            50.86693
+          ],
+          [
+            3.19768,
+            50.86254
+          ],
+          [
+            3.19935,
+            50.85795
+          ],
+          [
+            3.19998,
+            50.85326
+          ],
+          [
+            3.19956,
+            50.84856
+          ],
+          [
+            3.19809,
+            50.84394
+          ],
+          [
+            3.19561,
+            50.8395
+          ],
+          [
+            3.19216,
+            50.83533
+          ],
+          [
+            3.18782,
+            50.83151
+          ],
+          [
+            3.18266,
+            50.8281
+          ],
+          [
+            3.1768,
+            50.8252
+          ],
+          [
+            3.17035,
+            50.82284
+          ],
+          [
+            3.16344,
+            50.82108
+          ],
+          [
+            3.1562,
+            50.81995
+          ],
+          [
+            3.14879,
+            50.81948
+          ],
+          [
+            3.14134,
+            50.81967
+          ],
+          [
+            3.13401,
+            50.82053
+          ],
+          [
+            3.12695,
+            50.82203
+          ],
+          [
+            3.12029,
+            50.82414
+          ],
+          [
+            3.11416,
+            50.82682
+          ],
+          [
+            3.1087,
+            50.83002
+          ],
+          [
+            3.104,
+            50.83368
+          ],
+          [
+            3.10017,
+            50.83772
+          ],
+          [
+            3.09727,
+            50.84205
+          ],
+          [
+            3.09537,
+            50.84661
+          ],
+          [
+            3.09451,
+            50.85128
+          ],
+          [
+            3.0947,
+            50.85599
+          ],
+          [
+            3.09594,
+            50.86063
+          ],
+          [
+            3.09821,
+            50.86512
+          ],
+          [
+            3.10145,
+            50.86936
+          ],
+          [
+            3.10561,
+            50.87327
+          ],
+          [
+            3.1106,
+            50.87676
+          ],
+          [
+            3.11633,
+            50.87978
+          ],
+          [
+            3.12267,
+            50.88226
+          ],
+          [
+            3.1295,
+            50.88416
+          ],
+          [
+            3.13669,
+            50.88542
+          ],
+          [
+            3.14409,
+            50.88603
+          ],
+          [
+            3.14722,
+            50.88609
+          ]
+        ]
+      ]
+    },
+    "country": "BE",
+    "upperLimit": {
+      "value": 150,
+      "unit": 6,
+      "referenceDatum": 2
+    },
+    "lowerLimit": {
+      "value": 0,
+      "unit": 1,
+      "referenceDatum": 0
+    },
+    "createdAt": "2022-04-21T11:48:44.876Z",
+    "updatedAt": "2026-04-06T08:40:09.601Z",
+    "createdBy": "AUTO-IMPORTER",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "activity": 1,
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "byNotam": false,
+          "sunrise": true,
+          "sunset": true,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "byNotam": false,
+          "sunrise": true,
+          "sunset": true,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "byNotam": false,
+          "sunrise": true,
+          "sunset": true,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "byNotam": false,
+          "sunrise": true,
+          "sunset": true,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "byNotam": false,
+          "sunrise": true,
+          "sunset": true,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "byNotam": false,
+          "sunrise": true,
+          "sunset": true,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "byNotam": false,
+          "sunrise": true,
+          "sunset": true,
+          "publicHolidaysExcluded": false
+        }
+      ],
+      "remarks": "Paradrop activity, information on Moorsele freq"
+    },
+    "requestCompliance": false,
+    "dataIngestion": true,
+    "deletable": true
+  },
+  {
+    "_id": "6b1343a4a007600c4256ee96",
+    "name": "SAN FRANCISCO CLASS B",
+    "dataIngestion": true,
+    "type": 4,
+    "icaoClass": 1,
+    "activity": 0,
+    "onDemand": false,
+    "onRequest": false,
+    "byNotam": false,
+    "specialAgreement": false,
+    "requestCompliance": false,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -121.98083,
+            37.85472
+          ],
+          [
+            -121.96083,
+            37.69722
+          ],
+          [
+            -122.15778,
+            37.88639
+          ],
+          [
+            -121.98083,
+            37.85472
+          ]
+        ]
+      ]
+    },
+    "country": "US",
+    "upperLimit": {
+      "value": 10000,
+      "unit": 1,
+      "referenceDatum": 1
+    },
+    "lowerLimit": {
+      "value": 5000,
+      "unit": 1,
+      "referenceDatum": 1
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "deletable": true,
+    "createdAt": "2026-12-04T22:50:12.492Z",
+    "updatedAt": "2026-12-04T22:50:12.492Z",
+    "createdBy": "openaip-system",
+    "updatedBy": "openaip-system"
+  },
+  {
+    "_id": "6261467856f327852431b026",
+    "name": "SBR211-NORTE_DOIS",
+    "type": 0,
+    "icaoClass": 5,
+    "onDemand": false,
+    "onRequest": false,
+    "byNotam": false,
+    "specialAgreement": false,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -35.04167,
+            -5.64667
+          ],
+          [
+            -35.18817,
+            -5.58167
+          ],
+          [
+            -35.27,
+            -5.33317
+          ],
+          [
+            -34.88317,
+            -5.44167
+          ],
+          [
+            -35.04167,
+            -5.64667
+          ]
+        ]
+      ]
+    },
+    "country": "BR",
+    "upperLimit": {
+      "value": 290,
+      "unit": 6,
+      "referenceDatum": 2
+    },
+    "lowerLimit": {
+      "value": 0,
+      "unit": 1,
+      "referenceDatum": 1
+    },
+    "createdAt": "2022-04-21T11:56:40.996Z",
+    "updatedAt": "2023-03-10T10:19:34.548Z",
+    "createdBy": "AUTO-IMPORTER",
+    "updatedBy": "openaip-system",
+    "activity": 0,
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "requestCompliance": false,
+    "dataIngestion": true,
+    "deletable": true
+  },
+  {
+    "_id": "694b181d9cbe262ff76deaff",
+    "createdBy": "348442891057656928",
+    "createdAt": "2025-12-23T22:30:53.878Z",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedAt": "2025-12-24T13:42:10.719Z",
+    "name": "ZOM 7",
+    "dataIngestion": false,
+    "type": 14,
+    "icaoClass": 2,
+    "activity": 0,
+    "onDemand": false,
+    "onRequest": false,
+    "byNotam": false,
+    "specialAgreement": false,
+    "requestCompliance": false,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -56.30694,
+            -32.94
+          ],
+          [
+            -56.11,
+            -32.9275
+          ],
+          [
+            -56.0725,
+            -32.54667
+          ],
+          [
+            -56.29472,
+            -32.52
+          ],
+          [
+            -56.30694,
+            -32.94
+          ]
+        ]
+      ]
+    },
+    "country": "UY",
+    "upperLimit": {
+      "value": 100,
+      "unit": 6,
+      "referenceDatum": 2
+    },
+    "lowerLimit": {
+      "value": 0,
+      "unit": 1,
+      "referenceDatum": 0
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false,
+          "remarks": "H24"
+        },
+        {
+          "dayOfWeek": 1,
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false,
+          "remarks": "H24"
+        },
+        {
+          "dayOfWeek": 2,
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false,
+          "remarks": "H24"
+        },
+        {
+          "dayOfWeek": 3,
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false,
+          "remarks": "H24"
+        },
+        {
+          "dayOfWeek": 4,
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false,
+          "remarks": "H24"
+        },
+        {
+          "dayOfWeek": 5,
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false,
+          "remarks": "H24"
+        },
+        {
+          "dayOfWeek": 6,
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false,
+          "remarks": "H24"
+        }
+      ],
+      "remarks": "H24"
+    },
+    "deletable": true
+  },
+  {
+    "_id": "69a97378812aad90248c44ce",
+    "createdBy": "tpoDi88TDDR84yNOiQ0tSXmYcqX2",
+    "createdAt": "2026-03-05T12:13:44.082Z",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedAt": "2026-03-05T20:26:04.755Z",
+    "name": "FBR13 MAKGADIKGADI PANS GAME RESERVE",
+    "dataIngestion": false,
+    "type": 1,
+    "icaoClass": 8,
+    "activity": 0,
+    "onDemand": false,
+    "onRequest": true,
+    "byNotam": false,
+    "specialAgreement": false,
+    "requestCompliance": true,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            24.35,
+            -20.83333
+          ],
+          [
+            25.1,
+            -20.83333
+          ],
+          [
+            25.11667,
+            -20.21667
+          ],
+          [
+            24.26667,
+            -20.23333
+          ],
+          [
+            24.35,
+            -20.83333
+          ]
+        ]
+      ]
+    },
+    "country": "BW",
+    "upperLimit": {
+      "value": 5000,
+      "unit": 1,
+      "referenceDatum": 0
+    },
+    "lowerLimit": {
+      "value": 0,
+      "unit": 1,
+      "referenceDatum": 0
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "remarks": "No flight below 5000ft AGL except landing/takeoff or emergency without permission of Director of Wildlife and National Parks. Source: Botswana AIP AMDT 02/2025 ENR 5.1",
+    "deletable": true
+  },
+  {
+    "_id": "6ad9db7895a8a4ade418af81",
+    "name": "LOS GILES",
+    "dataIngestion": false,
+    "type": 28,
+    "icaoClass": 8,
+    "activity": 5,
+    "onDemand": false,
+    "onRequest": false,
+    "byNotam": false,
+    "specialAgreement": false,
+    "requestCompliance": false,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -15.51028,
+            28.14333
+          ],
+          [
+            -15.47528,
+            28.11889
+          ],
+          [
+            -15.44917,
+            28.13083
+          ],
+          [
+            -15.51028,
+            28.14333
+          ]
+        ]
+      ]
+    },
+    "country": "ES",
+    "upperLimit": {
+      "value": 1000,
+      "unit": 1,
+      "referenceDatum": 0
+    },
+    "lowerLimit": {
+      "value": 0,
+      "unit": 1,
+      "referenceDatum": 0
+    },
+    "upperLimitMax": {
+      "value": 1650,
+      "unit": 1,
+      "referenceDatum": 1
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ],
+      "remarks": "Zona ENR 5.5 GCCCGLD001 \"Los Giles\" (AIP Espana, aip.enaire.es, LE_ENR_5_5_en). Actividad deportiva de parapente y ala delta. Limites verticales oficiales SFC-1000 ft AGL / 1650 ft AMSL (lo que resulte mayor). HR oficial SR-SS (sunrise-sunset); el formulario no admite este valor, por lo que se deja 24H y se documenta aqui. Operador: FECDA (fecda@fecda.org, +34-611 189 228 / +34-696 860 216)."
+    },
+    "deletable": true,
+    "createdAt": "2026-10-22T20:32:47.776Z",
+    "updatedAt": "2026-10-22T20:32:47.777Z",
+    "createdBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1"
+  },
+  {
+    "_id": "67dbf09ba7f2a48e4ee0b185",
+    "createdBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "createdAt": "2025-03-20T10:40:27.362Z",
+    "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+    "updatedAt": "2026-10-09T09:37:23.530Z",
+    "name": "FIS LANGEN",
+    "dataIngestion": true,
+    "type": 33,
+    "icaoClass": 8,
+    "activity": 0,
+    "onDemand": false,
+    "onRequest": false,
+    "byNotam": false,
+    "specialAgreement": false,
+    "requestCompliance": false,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            8.45083,
+            49.47361
+          ],
+          [
+            8.22333,
+            48.97583
+          ],
+          [
+            8.22972,
+            48.96889
+          ],
+          [
+            8.20333,
+            48.95972
+          ],
+          [
+            8.19194,
+            48.95194
+          ],
+          [
+            8.14667,
+            48.9025
+          ],
+          [
+            8.12361,
+            48.86889
+          ],
+          [
+            8.10222,
+            48.8175
+          ],
+          [
+            8.07306,
+            48.79278
+          ],
+          [
+            8.05833,
+            48.78889
+          ],
+          [
+            8.03639,
+            48.78972
+          ],
+          [
+            8.02611,
+            48.78278
+          ],
+          [
+            8.01917,
+            48.76417
+          ],
+          [
+            8.00222,
+            48.75889
+          ],
+          [
+            7.97306,
+            48.75861
+          ],
+          [
+            7.9675,
+            48.7475
+          ],
+          [
+            7.9625,
+            48.72083
+          ],
+          [
+            7.88417,
+            48.65972
+          ],
+          [
+            7.84528,
+            48.64583
+          ],
+          [
+            7.83333,
+            48.62556
+          ],
+          [
+            7.80556,
+            48.59333
+          ],
+          [
+            7.80056,
+            48.5775
+          ],
+          [
+            7.80556,
+            48.55806
+          ],
+          [
+            7.80361,
+            48.53722
+          ],
+          [
+            7.80528,
+            48.51417
+          ],
+          [
+            7.79417,
+            48.50139
+          ],
+          [
+            7.76806,
+            48.48972
+          ],
+          [
+            7.76639,
+            48.46167
+          ],
+          [
+            7.73361,
+            48.39889
+          ],
+          [
+            7.73306,
+            48.37111
+          ],
+          [
+            7.74444,
+            48.32722
+          ],
+          [
+            7.73389,
+            48.31806
+          ],
+          [
+            7.69917,
+            48.30639
+          ],
+          [
+            7.68944,
+            48.29361
+          ],
+          [
+            7.66639,
+            48.22111
+          ],
+          [
+            7.64556,
+            48.20861
+          ],
+          [
+            7.62944,
+            48.18361
+          ],
+          [
+            7.59972,
+            48.15611
+          ],
+          [
+            7.60056,
+            48.14083
+          ],
+          [
+            7.59361,
+            48.13083
+          ],
+          [
+            7.57722,
+            48.12
+          ],
+          [
+            7.5775,
+            48.09667
+          ],
+          [
+            7.56917,
+            48.08028
+          ],
+          [
+            7.57389,
+            48.0525
+          ],
+          [
+            7.56889,
+            48.03806
+          ],
+          [
+            7.5725,
+            48.02944
+          ],
+          [
+            7.61861,
+            47.98583
+          ],
+          [
+            7.62194,
+            47.97222
+          ],
+          [
+            7.60944,
+            47.95417
+          ],
+          [
+            7.58361,
+            47.93167
+          ],
+          [
+            7.58306,
+            47.90194
+          ],
+          [
+            7.57222,
+            47.88917
+          ],
+          [
+            7.55694,
+            47.87889
+          ],
+          [
+            7.55583,
+            47.86722
+          ],
+          [
+            7.56361,
+            47.84889
+          ],
+          [
+            7.56028,
+            47.83667
+          ],
+          [
+            7.54389,
+            47.80861
+          ],
+          [
+            7.52972,
+            47.77944
+          ],
+          [
+            7.5475,
+            47.74139
+          ],
+          [
+            7.54556,
+            47.725
+          ],
+          [
+            7.51444,
+            47.70278
+          ],
+          [
+            7.51167,
+            47.69667
+          ],
+          [
+            7.51972,
+            47.68028
+          ],
+          [
+            7.52278,
+            47.66194
+          ],
+          [
+            7.55917,
+            47.63833
+          ],
+          [
+            7.56972,
+            47.6275
+          ],
+          [
+            7.5875,
+            47.60833
+          ],
+          [
+            7.59278,
+            47.59722
+          ],
+          [
+            7.68694,
+            47.56861
+          ],
+          [
+            7.75528,
+            47.58667
+          ],
+          [
+            7.74917,
+            47.69694
+          ],
+          [
+            7.96667,
+            48.1
+          ],
+          [
+            8.32139,
+            48.17
+          ],
+          [
+            9.55,
+            48.16667
+          ],
+          [
+            9.55,
+            47.88972
+          ],
+          [
+            9.83528,
+            47.89806
+          ],
+          [
+            10.50028,
+            48.47278
+          ],
+          [
+            10.52611,
+            49.275
+          ],
+          [
+            9.45083,
+            49.37778
+          ],
+          [
+            8.45083,
+            49.47361
+          ]
+        ]
+      ]
+    },
+    "country": "DE",
+    "upperLimit": {
+      "value": 100,
+      "unit": 6,
+      "referenceDatum": 2
+    },
+    "lowerLimit": {
+      "value": 0,
+      "unit": 1,
+      "referenceDatum": 0
+    },
+    "frequencies": [
+      {
+        "value": "128.950",
+        "primary": true,
+        "unit": 2,
+        "name": "LANGEN INFORMATION",
+        "_id": "6ac762821061073b18dcf6b7"
+      }
+    ],
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "startTime": "00:00",
+          "endTime": "00:00",
+          "byNotam": false,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "transponderSettings": [
+      {
+        "code": "3702",
+        "primary": false,
+        "remarks": "Transpondercode is used only for Flight Monitoring ( AIP AIC VFR 01/26. )"
+      }
+    ],
+    "deletable": true
+  },
+  {
+    "_id": "66e6e15304f2ff8f2c98869b",
+    "createdBy": "T0f5jJVUgBRBPdrsQEPBJxTC4ad2",
+    "createdAt": "2024-09-15T13:29:55.260Z",
+    "updatedBy": "OPONcQnzWGOLiJSceNaf8pvx1fA2",
+    "updatedAt": "2024-09-16T14:52:26.145Z",
+    "name": "NINHO",
+    "dataIngestion": false,
+    "type": 28,
+    "icaoClass": 8,
+    "activity": 0,
+    "onDemand": false,
+    "onRequest": false,
+    "byNotam": true,
+    "specialAgreement": false,
+    "requestCompliance": false,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -47.30967,
+            -22.82406
+          ],
+          [
+            -47.38442,
+            -22.78869
+          ],
+          [
+            -47.43833,
+            -22.83108
+          ],
+          [
+            -47.34433,
+            -22.87669
+          ],
+          [
+            -47.30967,
+            -22.82406
+          ]
+        ]
+      ]
+    },
+    "country": "BR",
+    "upperLimit": {
+      "value": 3000,
+      "unit": 1,
+      "referenceDatum": 1
+    },
+    "lowerLimit": {
+      "value": 0,
+      "unit": 1,
+      "referenceDatum": 0
+    },
+    "hoursOfOperation": {
+      "operatingHours": [
+        {
+          "dayOfWeek": 0,
+          "byNotam": true,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 1,
+          "byNotam": true,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 2,
+          "byNotam": true,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 3,
+          "byNotam": true,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 4,
+          "byNotam": true,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 5,
+          "byNotam": true,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        },
+        {
+          "dayOfWeek": 6,
+          "byNotam": true,
+          "sunrise": false,
+          "sunset": false,
+          "publicHolidaysExcluded": false
+        }
+      ]
+    },
+    "deletable": true
+  }
+]

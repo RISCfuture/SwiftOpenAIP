@@ -1,0 +1,118 @@
+# CI Matrix Policy
+#
+# The package's macOS 27 floor needs the macOS 27 SDK, which ships with Xcode 27: the `xcode-27`
+# pool provides it, and its bundled Swift 6.4 toolchain is selected with the Xcode. Linux builds
+# with Swift 6.4, the earliest toolchain that reads the 6.4 manifest.
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  route:
+    uses: RISCfuture/ci-workflows/.github/workflows/minerva-route.yml@1.1.0
+    permissions:
+      contents: read
+  tests-darwin:
+    name: Build and Test (macOS)
+    needs: route
+    runs-on: ${{ fromJSON(needs.route.outputs.macos-27) }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: maxim-lobanov/setup-xcode@v1.7.0
+        with:
+          xcode-version: latest
+      - name: Cache SwiftPM build products
+        uses: actions/cache@v6.1.0
+        with:
+          path: |
+            .build
+            ~/.cache/org.swift.swiftpm
+            ~/Library/Caches/org.swift.swiftpm
+          key: swiftpm-test-xcode-27-${{ hashFiles('Package.resolved') }}
+      - name: Build
+        run: swift build -v
+      - name: Test
+        run: swift test -v
+      - &live-exports
+        # The tests stub the network; this lists the live export bucket and downloads and reads a
+        # small country's exports through each platform's real HTTP stack.
+        name: Download and read live exports
+        run: swift run SwiftOpenAIP_E2E --country li --working-directory "$RUNNER_TEMP/openaip"
+  tests-linux:
+    name: Build and Test (Linux)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: SwiftyLab/setup-swift@v1.14.2
+        with:
+          swift-version: "6.4"
+      - name: Cache SwiftPM build products
+        uses: actions/cache@v6.1.0
+        with:
+          path: |
+            .build
+            ~/.cache/org.swift.swiftpm
+            ~/Library/Caches/org.swift.swiftpm
+          key: swiftpm-test-ubuntu-latest-swift6.4-${{ hashFiles('Package.resolved') }}
+      - name: Build
+        run: swift build -v
+      - name: Test
+        run: swift test -v
+      - *live-exports
+  docs:
+    name: Build Documentation
+    if: github.event_name != 'push'
+    runs-on: xcode-27
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: maxim-lobanov/setup-xcode@v1.7.0
+        with:
+          xcode-version: latest
+      - name: Cache SwiftPM build products
+        uses: actions/cache@v6.1.0
+        with:
+          path: |
+            .build
+            ~/.cache/org.swift.swiftpm
+            ~/Library/Caches/org.swift.swiftpm
+          key: swiftpm-docs-xcode-27-${{ hashFiles('Package.resolved') }}
+      - name: Build documentation
+        run: |
+          swift package \
+           --allow-writing-to-directory "$RUNNER_TEMP/docs" \
+           generate-documentation --target SwiftOpenAIP --output-path "$RUNNER_TEMP/docs" \
+           --warnings-as-errors
+  lint:
+    name: Run SwiftLint
+    runs-on: ubuntu-latest
+    container: ghcr.io/realm/swiftlint:0.65.1
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - name: Run SwiftLint
+        run: swiftlint --strict
+  swift-format:
+    name: Run swift-format
+    runs-on: ubuntu-latest
+    container:
+      image: swift:6.4
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - name: Download .swift-format config
+        run: |
+          apt-get update && apt-get install -y wget
+          wget -O .swift-format \
+            https://gist.githubusercontent.com/RISCfuture/e0c21afb7bd80a88d128a42bf40d2ecd/raw/.swift-format
+      - name: Run swift-format lint
+        run: swift format lint --strict -r .

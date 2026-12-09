@@ -1,0 +1,132 @@
+{
+ "limit": 2,
+ "totalCount": 1,
+ "totalPages": 1,
+ "page": 1,
+ "nextPage": null,
+ "items": [
+  {
+   "_id": "6b0de587d04a0b1aa046fa9c",
+   "createdBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+   "createdAt": "2026-11-30T21:07:19.222Z",
+   "updatedBy": "eBT9qSrxquPVguazo7MwJzzaf2p1",
+   "updatedAt": "2026-11-30T21:28:28.140Z",
+   "name": "LSRGS1",
+   "dataIngestion": false,
+   "type": 1,
+   "icaoClass": 8,
+   "activity": 0,
+   "onDemand": false,
+   "onRequest": false,
+   "byNotam": false,
+   "specialAgreement": false,
+   "requestCompliance": false,
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       7.43472,
+       46.27806
+      ],
+      [
+       7.46722,
+       46.23333
+      ],
+      [
+       7.50333,
+       46.245
+      ],
+      [
+       7.47194,
+       46.29389
+      ],
+      [
+       7.43472,
+       46.27806
+      ]
+     ]
+    ]
+   },
+   "country": "CH",
+   "upperLimit": {
+    "value": 3000,
+    "unit": 1,
+    "referenceDatum": 1
+   },
+   "lowerLimit": {
+    "value": 0,
+    "unit": 1,
+    "referenceDatum": 0
+   },
+   "hoursOfOperation": {
+    "operatingHours": [
+     {
+      "dayOfWeek": 0,
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "byNotam": false,
+      "sunrise": false,
+      "sunset": false,
+      "publicHolidaysExcluded": false
+     },
+     {
+      "dayOfWeek": 1,
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "byNotam": false,
+      "sunrise": false,
+      "sunset": false,
+      "publicHolidaysExcluded": false
+     },
+     {
+      "dayOfWeek": 2,
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "byNotam": false,
+      "sunrise": false,
+      "sunset": false,
+      "publicHolidaysExcluded": false
+     },
+     {
+      "dayOfWeek": 3,
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "byNotam": false,
+      "sunrise": false,
+      "sunset": false,
+      "publicHolidaysExcluded": false
+     },
+     {
+      "dayOfWeek": 4,
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "byNotam": false,
+      "sunrise": false,
+      "sunset": false,
+      "publicHolidaysExcluded": false
+     },
+     {
+      "dayOfWeek": 5,
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "byNotam": false,
+      "sunrise": false,
+      "sunset": false,
+      "publicHolidaysExcluded": false
+     },
+     {
+      "dayOfWeek": 6,
+      "startTime": "00:00",
+      "endTime": "00:00",
+      "byNotam": false,
+      "sunrise": false,
+      "sunset": false,
+      "publicHolidaysExcluded": false
+     }
+    ]
+   },
+   "deletable": true
+  }
+ ]
+}
