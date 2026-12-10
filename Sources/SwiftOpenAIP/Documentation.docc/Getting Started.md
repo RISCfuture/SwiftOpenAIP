@@ -40,6 +40,11 @@ Leave out `countries` to download every country. The worldwide airport export al
 megabytes, so consider downloading only what you need, or saving the exports and reading them
 again later.
 
+To download only the exports that have changed, list them with ``ExportDownloader/files()``,
+compare each file's ``ExportFile/entityTag`` with the one you saved, and fetch the changed ones
+with ``ExportDownloader/data(of:)``. OpenAIP rewrites every export each day, so
+``ExportFile/lastModified`` changes even when a file's contents don't.
+
 ### Reading Export Files
 
 An export you have already downloaded is read with ``OpenAIPDataset/read(url:layer:errorCallback:)``.

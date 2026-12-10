@@ -8,7 +8,7 @@ import Foundation
 final class ExportListingParser: NSObject, XMLParserDelegate {
 
   private static let wantedElements: Set<String> = [
-    "Key", "LastModified", "Size", "IsTruncated", "NextContinuationToken", "Message"
+    "Key", "LastModified", "ETag", "Size", "IsTruncated", "NextContinuationToken", "Message"
   ]
 
   private var entries = [Entry]()
@@ -90,6 +90,7 @@ final class ExportListingParser: NSObject, XMLParserDelegate {
     switch elementName {
       case "Key": entry?.key = value
       case "LastModified": entry?.lastModified = value
+      case "ETag": entry?.entityTag = value.trimmingCharacters(in: ["\""])
       case "Size": entry?.size = value
       case "IsTruncated": isTruncated = value == "true"
       case "NextContinuationToken": continuationToken = value
@@ -102,6 +103,7 @@ final class ExportListingParser: NSObject, XMLParserDelegate {
   struct Entry: Sendable, Hashable {
     var key = ""
     var lastModified = ""
+    var entityTag: String?
     var size = ""
   }
 

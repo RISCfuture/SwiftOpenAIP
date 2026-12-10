@@ -16,6 +16,8 @@ reported through an error callback.
 - `ExportDownloader` lists OpenAIP's export bucket and downloads the exports of any countries
   and layers, with bounded concurrency. On Linux it downloads with AsyncHTTPClient, because the
   export host sends a `Content-Encoding` FoundationNetworking rejects
+- `ExportFile` describes each listed export, with the bucket's entity tag, which tells whether an
+  export's contents have changed where `lastModified` can't: OpenAIP rewrites every export daily
 - `CoreAPIClient` fetches records by identifier, pages, or every page, with a typed filter for
   each layer, and downloads record images
 - Downloads and Core API responses are read off the caller's actor

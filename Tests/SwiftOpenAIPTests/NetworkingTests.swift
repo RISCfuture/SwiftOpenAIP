@@ -43,6 +43,7 @@ struct `Export listing` {
     #expect(airspaces.country == Locale.Region("CH"))
     #expect(airspaces.size == 5678)
     #expect(airspaces.lastModified == Date(timeIntervalSince1970: 1_796_778_143))
+    #expect(airspaces.entityTag == "8be98ff1c00a422982434327765381fa")
     #expect(airspaces.url == stub.baseURL.appending(component: "ch_asp.json"))
   }
 

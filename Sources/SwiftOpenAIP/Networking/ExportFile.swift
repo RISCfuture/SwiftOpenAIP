@@ -18,6 +18,19 @@ public struct ExportFile: Sendable, Hashable, Identifiable {
   /// Where the file can be downloaded from.
   public let url: URL
 
+  /**
+   The bucket's entity tag for the file, without its surrounding quotes, or `nil` if the
+   listing doesn't give one.
+
+   Compare it with an earlier listing's to tell whether a file's contents have changed:
+   ``lastModified`` changes each time OpenAIP rewrites a file, even with the same contents.
+   Treat the tag as opaque. A file uploaded in one part is tagged with the MD5 digest of its
+   contents. A file uploaded in several parts is tagged with a digest of its parts' digests,
+   suffixed with the part count, so the same contents uploaded in different parts get a
+   different tag.
+   */
+  public let entityTag: String?
+
   /// The file's name, such as `ch_apt.json`.
   public var id: String { url.lastPathComponent }
 
@@ -30,13 +43,22 @@ public struct ExportFile: Sendable, Hashable, Identifiable {
      - lastModified: When OpenAIP last wrote the file.
      - size: The file's size, in bytes.
      - url: Where the file can be downloaded from.
+     - entityTag: The bucket's entity tag for the file, without its surrounding quotes.
    */
-  public init(country: Locale.Region, layer: Layer, lastModified: Date, size: UInt64, url: URL) {
+  public init(
+    country: Locale.Region,
+    layer: Layer,
+    lastModified: Date,
+    size: UInt64,
+    url: URL,
+    entityTag: String? = nil
+  ) {
     self.country = country
     self.layer = layer
     self.lastModified = lastModified
     self.size = size
     self.url = url
+    self.entityTag = entityTag
   }
 
   /**
@@ -59,7 +81,8 @@ public struct ExportFile: Sendable, Hashable, Identifiable {
       layer: layer,
       lastModified: lastModified,
       size: size,
-      url: baseURL.appending(component: filename)
+      url: baseURL.appending(component: filename),
+      entityTag: entry.entityTag
     )
   }
 
