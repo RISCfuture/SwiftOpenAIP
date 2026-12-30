@@ -149,7 +149,9 @@ jobs:
                 ""
               end;
             "- Exports downloaded: \(.date)",
-            "- Outcome: \(if .failed then "**failed**" else "clean" end)",
+            "- Outcome: \(if .failed then "**failed**"
+                          elif (.drift | length) > 0 then "no new errors, but \(.drift | length) count(s) drifted"
+                          else "clean" end)",
             (.failureReasons[] | "  - \(quoted)"),
             "",
             groups(if .baselineDate then "Record errors not seen in the \(.baselineDate) run"
@@ -169,7 +171,8 @@ jobs:
               | "| \(.key) | \(.total) |"),
             "",
             "### Every record error", "",
-            (.errorGroups | length | tostring) + " group(s); the full list is in the report artifact."
+            "\(.errorGroups | length) group(s), \(.newErrorGroups | length) of them new;"
+              + " the full list is in the report artifact."
           ' "$REPORT" > "$RUNNER_TEMP/report.md" 2>/dev/null || {
             echo "The run produced no report. The tail of its log:"
             echo

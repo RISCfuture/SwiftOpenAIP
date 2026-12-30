@@ -247,28 +247,33 @@ struct Drift: Codable {
     self.reason = reason
   }
 
-  /// Every count in `current` that moved beyond tolerance from `baseline`, and every export the
-  /// baseline read that `current` did not.
+  /// Every count in `current` that moved beyond tolerance from `baseline`, and the records of every
+  /// export the baseline read that `current` did not. Counts below the minimum are left out of
+  /// both: OpenAIP publishes no export for a country without records, so deleting the last few
+  /// records of a layer removes the export.
   static func between(
     _ baseline: [String: SourceReport],
     and current: [String: SourceReport]
   ) -> [Self] {
     baseline.sorted { $0.key < $1.key }.flatMap { name, was -> [Self] in
       guard let now = current[name], now.failure == nil else {
-        guard was.failure == nil else { return [] }
-        return [
-          Self(
-            source: name,
-            measure: "source",
-            was: 1,
-            now: nil,
-            reason: "The export was not read this run."
-          )
-        ]
+        return missingRecords(
+          source: name,
+          was: was,
+          reason: current[name] == nil
+            ? "The export is no longer listed." : "The export could not be read."
+        )
       }
       return was.counts.sorted { $0.key < $1.key }.compactMap { measure, wasCount in
         drift(source: name, measure: measure, was: wasCount, now: now.counts[measure] ?? 0)
       }
+    }
+  }
+
+  private static func missingRecords(source: String, was: SourceReport, reason: String) -> [Self] {
+    Measure.records.compactMap { measure in
+      guard let count = was.counts[measure.rawValue], count >= minimumBaseline else { return nil }
+      return Self(source: source, measure: measure.rawValue, was: count, now: nil, reason: reason)
     }
   }
 
